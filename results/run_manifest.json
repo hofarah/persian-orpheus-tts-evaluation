@@ -1,0 +1,107 @@
+{
+  "run_id": "eval_v1",
+  "timestamp_utc": "2026-08-01T02:21:50.845741+00:00",
+  "seed": 3407,
+  "config": {
+    "run": {
+      "run_id": "eval_v1",
+      "seed": 3407,
+      "device": "${EVALUATION_DEVICE:-cuda}",
+      "output_dir": "${EVALUATION_OUTPUT_DIR:-.}",
+      "evaluation_sample_rate": 24000,
+      "human_eval_loudness_lufs": -23.0
+    },
+    "paths": {
+      "cache_dir": ".cache",
+      "generated_dir": "generated",
+      "results_dir": "results",
+      "figures_dir": "figures",
+      "tables_dir": "tables",
+      "logs_dir": "logs",
+      "reference_audio_dir": "data/reference_audio"
+    },
+    "datasets": {
+      "in_domain": {
+        "manifest": "data/in_domain_manifest.csv",
+        "description": "Same-speaker held-out set. Source corpus David-ger/tts-orpheus-persian is the full PersianVox_NM; training consumed a contiguous 55% prefix, so evaluation is drawn from the remainder with a 300-row boundary buffer. This is a SOURCE-LEVEL split (later magazine articles), not a random utterance split.\n",
+        "has_reference_audio": true,
+        "reference_audio_kind": "snac_codec_reconstruction",
+        "speaker_similarity_valid": true,
+        "paired_prosody_valid": true
+      },
+      "challenge": {
+        "manifest": "data/challenge_manifest.csv",
+        "description": "Authored 320-sentence robustness set, 15 categories, text-only.",
+        "has_reference_audio": false,
+        "speaker_similarity_valid": false,
+        "paired_prosody_valid": false
+      },
+      "external": {
+        "manifest": "data/external_manifest.csv",
+        "description": "Independent Persian corpus (Common Voice fa). Cross-speaker.",
+        "has_reference_audio": true,
+        "speaker_similarity_valid": false,
+        "paired_prosody_valid": false,
+        "reference_use": [
+          "asr_floor",
+          "human_natural_anchor",
+          "linguistic_coverage"
+        ]
+      }
+    },
+    "transliteration": {
+      "policy": "llm",
+      "model": "gpt-4.1-mini",
+      "trained_with": "gpt-5-mini",
+      "measured_cer_vs_training": 0.084,
+      "few_shot_anchors": 12
+    },
+    "generation": {
+      "max_new_tokens": 1200,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "repetition_penalty": 1.1,
+      "max_retries": 2,
+      "resume": true
+    },
+    "asr": {
+      "primary": {
+        "name": "openai/whisper-large-v3",
+        "language": "fa",
+        "num_beams": 5,
+        "precision": "float16"
+      },
+      "secondary": {
+        "name": null
+      },
+      "auto_language_subset": 0.25
+    },
+    "metrics": {
+      "cer_primary": true,
+      "mos": {
+        "model": "utmos",
+        "note": "predicted MOS is NOT human MOS (spec \u00a728.4); DNSMOS is not a TTS naturalness metric (spec \u00a728.5)"
+      },
+      "speaker": {
+        "ecapa": "speechbrain/spkrec-ecapa-voxceleb",
+        "centroid_utterances": 20
+      },
+      "prosody": {
+        "f0_method": "pyin",
+        "f0_min": 65,
+        "f0_max": 400
+      }
+    },
+    "statistics": {
+      "bootstrap_resamples": 10000,
+      "confidence_level": 0.95,
+      "multiple_comparison_correction": "holm",
+      "paired_test": "wilcoxon",
+      "omnibus_test": "friedman"
+    }
+  },
+  "dataset_manifest_hashes": {
+    "data/in_domain_manifest.csv": "7c43756ec52d49abdf6505aa96eace81f70864f50891a172803b68103a8866de",
+    "data/challenge_manifest.csv": "ab511ecc52ee3915fe246492ba72c955ee10011b080f7919a64ab52853e6fe28"
+  }
+}

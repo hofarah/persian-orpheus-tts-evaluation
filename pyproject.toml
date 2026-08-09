@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persian-orpheus-eval"
+version = "1.0.0"
+description = "Reproducible evaluation framework for Persian-adapted Orpheus TTS"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+dependencies = [
+  "torch>=2.4",
+  "transformers==4.55.4",
+  "peft>=0.17",
+  "accelerate",
+  "snac",
+  "soundfile",
+  "librosa",
+  "numpy",
+  "scipy",
+  "pandas",
+  "pyarrow",
+  "pyyaml",
+  "tqdm",
+  "jiwer",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+speaker = ["speechbrain>=1.0"]
+prosody = ["pysptk>=1.0"]
+stats = ["statsmodels>=0.14"]
+translit = ["openai", "json_repair"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "adapters"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]

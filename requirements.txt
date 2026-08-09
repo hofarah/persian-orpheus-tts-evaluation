@@ -1,0 +1,30 @@
+# Persian Orpheus TTS evaluation framework
+# Pinned to what was actually executed on the RTX 3090 Ti run.
+
+# --- core ---
+torch==2.5.1
+transformers==4.55.4        # matches the project's inference notebook pin
+peft==0.17.1
+accelerate
+snac                        # SNAC 24 kHz neural codec
+soundfile
+librosa
+numpy
+scipy
+pandas
+pyarrow
+pyyaml
+tqdm
+
+# --- metrics ---
+jiwer                       # reference WER/CER implementation (cross-check)
+speechbrain                 # ECAPA-TDNN speaker embeddings
+pysptk                      # SPTK mel-cepstral analysis (correct MCD scale)
+matplotlib
+
+# --- transliteration (optional; offline policies need neither) ---
+openai                      # any OpenAI-compatible endpoint
+json_repair
+
+# --- dev ---
+pytest

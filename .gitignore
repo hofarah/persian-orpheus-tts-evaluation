@@ -1,0 +1,29 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Hugging Face / dataset caches
+.cache/
+*.arrow
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Run-time scratch
+logs/
+generated/
+*.log
+
+# Credentials -- never commit
+.env
+*.pem
+
+# OS
+.DS_Store

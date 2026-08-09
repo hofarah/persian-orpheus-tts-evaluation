@@ -1,0 +1,20 @@
+% Auto-generated -- do not edit by hand.
+\begin{table}[t]
+\centering
+\caption{Ablation: Persian LoRA adaptation and input representation.}
+\label{tab:ablation}
+\begin{threeparttable}
+\begin{tabular}{lllrrrr}
+\toprule
+Base & LoRA & Input & CER & WER & MOS$_p$ & LID \\
+\midrule
+Orpheus-3B & no & Finglish & 0.420 & 0.816 & -- & 0.030 \\
+Orpheus-3B & yes & Finglish & 0.129 & 0.367 & -- & 0.967 \\
+Orpheus-3B & yes & Persian script & 0.427 & 0.727 & -- & 0.971 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item The Persian-script row is not a clean zero-shot condition: 10.5\% of training rows contained Persian script because of a data-pipeline fault, so the model has seen this input form. \textbf{Qwen3-TTS is deliberately absent from this table:} every row here varies one factor against a shared Orpheus-3B backbone, whereas Qwen3-TTS differs in backbone, codec, and training regime simultaneously, so it is not an arm of this ablation. It is reported in the main results and challenge tables instead.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

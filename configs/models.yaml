@@ -1,0 +1,141 @@
+# Systems under evaluation.
+#
+# `input_form` declares which surface form of the shared Persian sentence each
+# system consumes. It is recorded per sample as `actual_model_input` so that no
+# system can be given quietly-improved text (spec §18.2/§18.3).
+
+systems:
+
+  # --- S1: the proposed model ------------------------------------------------
+  ours_orpheus_finglish:
+    enabled: true
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "proposed"
+    base_model: "unsloth/orpheus-3b-0.1-ft"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-4865"
+    input_form: "finglish"
+    voice_tag: "female1"
+    dtype: "bfloat16"
+    # Speaker similarity against the training-speaker centroid is only a quality
+    # metric for systems that are TRYING to reproduce that speaker (spec 28.6/28.8).
+    targets_training_speaker: true
+
+  # --- S2: base-model control (Ablation A) -----------------------------------
+  orpheus_base:
+    enabled: true
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "control"
+    base_model: "unsloth/orpheus-3b-0.1-ft"
+    lora_path: null
+    input_form: "finglish"
+    voice_tag: "female1"
+    dtype: "bfloat16"
+    targets_training_speaker: true
+    note: >
+      No Persian adaptation. Receives the same Finglish string as S1 so the only
+      difference is the LoRA. Documented per spec §3.S2.
+
+  # --- S3: input-representation ablation (Ablation B) ------------------------
+  ours_orpheus_persian_script:
+    enabled: true
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "ablation"
+    base_model: "unsloth/orpheus-3b-0.1-ft"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-4865"
+    input_form: "persian_script"
+    voice_tag: "female1"
+    dtype: "bfloat16"
+    targets_training_speaker: true
+    confound: >
+      NOT a clean zero-shot test. Inspection finding F6: 10.46% of training rows
+      contained fully Persian-script text and 2.04% were mixed, because of a
+      bare `except:` in the dataset generator. The model has therefore seen
+      Persian script. Must be stated wherever RQ4 is discussed.
+
+  # --- S4: independent Persian baseline --------------------------------------
+  mms_tts_fas:
+    enabled: true
+    adapter: "mms_tts.MmsTtsAdapter"
+    role: "baseline"
+    checkpoint: "facebook/mms-tts-fas"
+    input_form: "persian_script"
+    native_sample_rate: 16000
+    license: "CC-BY-NC-4.0"
+    # MMS speaks with its own voice and never claimed to match this speaker.
+    # Scoring it against the training-speaker centroid would report a difference
+    # in speaker identity as if it were a quality deficit -- exactly what
+    # spec 28.6/28.8 forbids. Emitted as NaN instead.
+    targets_training_speaker: false
+
+  # --- S5: Persian-adapted Qwen3-TTS ----------------------------------------
+  ours_qwen3_tts_1.7b:
+    enabled: true
+    adapter: "qwen3_tts.Qwen3TTSAdapter"
+    role: "proposed_secondary"
+    # Requested checkpoint was ...-CustomVoice, which is the OUTPUT format of the
+    # official SFT script (it sets tts_model_type=custom_voice and populates
+    # spk_id). Base is the documented FT target. See docs/qwen3_tts_audit.md §1.
+    requested_checkpoint: "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+    init_checkpoint: "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+    checkpoint: "SET_BY_CHECKPOINT_SELECTION"
+    speaker: "fa_female1"
+    input_form: "finglish"          # identical string to ours_orpheus_finglish
+    native_sample_rate: 24000
+    targets_training_speaker: true
+    license: "Apache-2.0"
+    tuning_method: "full fine-tuning, 1928677440 trainable params"
+    comparability_note: >
+      NOT method-matched to Orpheus. Orpheus used LoRA (~60M trainable);
+      the official Qwen trainer has no LoRA path, so this is full fine-tuning
+      (~32x more trainable parameters). Training sets also differ slightly:
+      19,108 vs 19,458 rows (Orpheus additionally saw 200 rows later held out
+      for Qwen checkpoint selection and 150 rows whose Finglish transcripts were
+      destroyed by an upstream batching fault).
+
+  # --- Ablation C: training-scale series (no retraining required) ------------
+  # Same recipe, same data order, different step counts. Hours-seen assumes the
+  # measured 50.79 h corpus over 4865 steps at batch 1 x grad_accum 4.
+  ours_orpheus_step400:
+    enabled: false
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "ablation_scale"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-400"
+    input_form: "finglish"
+    approx_hours_seen: 4.2
+  ours_orpheus_step1000:
+    enabled: false
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "ablation_scale"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-1000"
+    input_form: "finglish"
+    approx_hours_seen: 10.4
+  ours_orpheus_step2000:
+    enabled: false
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "ablation_scale"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-2000"
+    input_form: "finglish"
+    approx_hours_seen: 20.9
+  ours_orpheus_step2600:
+    enabled: false
+    adapter: "ours_orpheus.OrpheusAdapter"
+    role: "ablation_scale"
+    lora_path: "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-2600"
+    input_form: "finglish"
+    approx_hours_seen: 27.1
+
+  # --- Not evaluated, with reasons (spec §3) ---------------------------------
+  xtts_v2:
+    enabled: false
+    status: "not_evaluated"
+    reason: >
+      Persian ('fa') is not in the XTTS-v2 supported-language list. Spec §3.S7
+      forbids silently mapping Persian to another language, so this is reported
+      as an explicit limitation rather than run.
+  persian_vits:
+    enabled: false
+    status: "pending_checkpoint_search"
+    reason: >
+      Requires a public Persian checkpoint with a valid model card, clear
+      license, reproducible inference, and no overlap with the evaluation
+      sentences. Reported as unavailable if none qualifies.

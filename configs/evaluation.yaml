@@ -1,0 +1,111 @@
+# Master configuration for the Persian Orpheus TTS evaluation.
+#
+# Nothing here is a hard-coded absolute path: every location is relative to the
+# evaluation root, and every credential comes from an environment variable
+# (spec §20). Freeze this file before the final test run (spec §18.12).
+
+run:
+  run_id: "eval_v1"
+  seed: 3407
+  device: "${EVALUATION_DEVICE:-cuda}"
+  output_dir: "${EVALUATION_OUTPUT_DIR:-.}"
+  # Common rate for evaluation-normalized audio. Raw waveforms are always kept
+  # at each system's native rate as well (spec §7.5-§7.7).
+  evaluation_sample_rate: 24000
+  # Loudness normalization is never applied before metrics that depend on
+  # original amplitude (spec §7.8/§7.9).
+
+paths:
+  cache_dir: ".cache"
+  generated_dir: "generated"
+  results_dir: "results"
+  figures_dir: "figures"
+  tables_dir: "tables"
+  logs_dir: "logs"
+  reference_audio_dir: "data/reference_audio"
+
+datasets:
+  in_domain:
+    manifest: "data/in_domain_manifest.csv"
+    description: >
+      Same-speaker held-out set. Source corpus David-ger/tts-orpheus-persian is
+      the full PersianVox_NM; training consumed a contiguous 55% prefix, so
+      evaluation is drawn from the remainder with a 300-row boundary buffer.
+      This is a SOURCE-LEVEL split (later magazine articles), not a random
+      utterance split.
+    has_reference_audio: true
+    reference_audio_kind: "snac_codec_reconstruction"
+    speaker_similarity_valid: true    # single speaker, same as training
+    paired_prosody_valid: true        # identical text + same speaker
+  challenge:
+    manifest: "data/challenge_manifest.csv"
+    description: "Authored 320-sentence robustness set, 15 categories, text-only."
+    has_reference_audio: false
+    speaker_similarity_valid: false   # no reference -> report NaN, never 0
+    paired_prosody_valid: false
+  external:
+    manifest: "data/external_manifest.csv"
+    # Common Voice fa was the intended source but could not be obtained (see
+    # results/external_stats.json for the exact failure); this is the text-only
+    # fallback, so there is NO reference audio and hence no external ASR floor.
+    description: "Independent Persian corpus (RohanAiLab/persian_daily_news), text-only."
+    has_reference_audio: false
+    # Cross-speaker similarity/MCD/F0-RMSE are NOT quality metrics (spec §28.8);
+    # here they are undefined outright, for want of any reference waveform.
+    speaker_similarity_valid: false
+    paired_prosody_valid: false
+    reference_use: ["linguistic_coverage"]
+
+transliteration:
+  policy: "llm"                 # llm | lexicon | rule
+  model: "gpt-4.1-mini"
+  # The released LoRA was trained with gpt-5-mini, which the configured endpoint
+  # does not serve. gpt-4.1-mini was chosen by measuring reproduction of the
+  # actual training transliteration (CER 0.084 few-shot). Recorded as a
+  # deviation in docs/baseline_notes.md.
+  trained_with: "gpt-5-mini"
+  measured_cer_vs_training: 0.084
+  few_shot_anchors: 12
+
+generation:
+  max_new_tokens: 1200          # == 171 SNAC groups == 14.59 s ceiling
+  temperature: 0.6
+  top_p: 0.95
+  repetition_penalty: 1.1
+  max_retries: 2
+  resume: true
+
+asr:
+  primary:
+    name: "openai/whisper-large-v3"
+    language: "fa"
+    num_beams: 5
+    precision: "float16"
+  # A second, Persian-specific system is required by spec §8. Fill in when a
+  # qualifying checkpoint is confirmed; leave null rather than reusing Whisper.
+  secondary:
+    name: null
+  # Fraction of each set also decoded with automatic language detection, to
+  # measure language confusion rather than assuming Persian (spec §8, §9).
+  auto_language_subset: 0.25
+
+metrics:
+  cer_primary: true             # CER is the headline Persian metric (spec §28.3)
+  mos:
+    model: "utmos"
+    note: "predicted MOS is NOT human MOS (spec §28.4); DNSMOS is not a TTS
+           naturalness metric (spec §28.5)"
+  speaker:
+    ecapa: "speechbrain/spkrec-ecapa-voxceleb"
+    centroid_utterances: 20     # spec §11 recommends 10-30
+  prosody:
+    f0_method: "pyin"
+    f0_min: 65
+    f0_max: 400
+
+statistics:
+  bootstrap_resamples: 10000
+  confidence_level: 0.95
+  multiple_comparison_correction: "holm"
+  paired_test: "wilcoxon"
+  omnibus_test: "friedman"

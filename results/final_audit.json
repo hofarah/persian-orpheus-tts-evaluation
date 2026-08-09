@@ -1,0 +1,126 @@
+{
+  "expected_counts": {
+    "in_domain": 400,
+    "challenge": 320,
+    "external": 500
+  },
+  "systems": [
+    "ours_orpheus_finglish",
+    "orpheus_base",
+    "ours_orpheus_persian_script",
+    "mms_tts_fas",
+    "ours_qwen3_tts_1.7b"
+  ],
+  "counts": {
+    "ours_orpheus_finglish": {
+      "in_domain": {
+        "records": 400,
+        "success": 400,
+        "wavs": 400,
+        "expected": 400
+      },
+      "challenge": {
+        "records": 320,
+        "success": 320,
+        "wavs": 320,
+        "expected": 320
+      },
+      "external": {
+        "records": 500,
+        "success": 500,
+        "wavs": 500,
+        "expected": 500
+      }
+    },
+    "orpheus_base": {
+      "in_domain": {
+        "records": 400,
+        "success": 400,
+        "wavs": 400,
+        "expected": 400
+      },
+      "challenge": {
+        "records": 320,
+        "success": 320,
+        "wavs": 320,
+        "expected": 320
+      },
+      "external": {
+        "records": 500,
+        "success": 500,
+        "wavs": 500,
+        "expected": 500
+      }
+    },
+    "ours_orpheus_persian_script": {
+      "in_domain": {
+        "records": 400,
+        "success": 400,
+        "wavs": 400,
+        "expected": 400
+      },
+      "challenge": {
+        "records": 320,
+        "success": 320,
+        "wavs": 320,
+        "expected": 320
+      },
+      "external": {
+        "records": 500,
+        "success": 500,
+        "wavs": 500,
+        "expected": 500
+      }
+    },
+    "mms_tts_fas": {
+      "in_domain": {
+        "records": 400,
+        "success": 400,
+        "wavs": 400,
+        "expected": 400
+      },
+      "challenge": {
+        "records": 320,
+        "success": 320,
+        "wavs": 320,
+        "expected": 320
+      },
+      "external": {
+        "records": 500,
+        "success": 500,
+        "wavs": 500,
+        "expected": 500
+      }
+    },
+    "ours_qwen3_tts_1.7b": {
+      "in_domain": {
+        "records": 400,
+        "success": 400,
+        "wavs": 400,
+        "expected": 400
+      },
+      "challenge": {
+        "records": 320,
+        "success": 320,
+        "wavs": 320,
+        "expected": 320
+      },
+      "external": {
+        "records": 500,
+        "success": 500,
+        "wavs": 500,
+        "expected": 500
+      }
+    }
+  },
+  "qwen_unexplained_missing": [],
+  "stale_asr_cache": [],
+  "duplicates": [],
+  "overwritten_systems": [],
+  "figures_without_qwen": [],
+  "tables_without_qwen": [],
+  "report_mismatches": [],
+  "empty_report_sections": [],
+  "verdict": "PASS",
+  "problems": []
+}

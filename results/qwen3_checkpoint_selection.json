@@ -1,0 +1,70 @@
+{
+  "rule": {
+    "pre_registered": true,
+    "source": "docs/qwen3_tts_audit.md §8",
+    "hard_filters": {
+      "max_failure_rate": 0.05,
+      "min_nonempty_rate": 0.95,
+      "no_nan_or_inf": true
+    },
+    "primary": "lowest validation CER",
+    "tie_break_1": "highest ECAPA speaker similarity within 0.005 CER",
+    "tie_break_2": "lowest abnormal-duration rate"
+  },
+  "validation_split": {
+    "n": 200,
+    "source": "corpus tail, held out from Qwen training",
+    "disjoint_from_evaluation_sets": true
+  },
+  "candidates": [
+    {
+      "checkpoint": "checkpoint-epoch-0",
+      "path": "/work/checkpoints/qwen3_tts/checkpoint-epoch-0",
+      "sample_presentations": 19108,
+      "val_loss": 7.54971,
+      "n_val": 200,
+      "failure_rate": 0.0,
+      "nonempty_rate": 1.0,
+      "nonfinite_count": 0,
+      "cer_mean": 0.2196,
+      "cer_median": 0.21734,
+      "speaker_sim_mean": 0.62739,
+      "duration_ratio_mean": 1.2319,
+      "abnormal_duration_rate": 0.0,
+      "mean_gen_seconds": 8.338,
+      "passes_hard_filters": true,
+      "exposure_delta_vs_orpheus": -350,
+      "orpheus_presentations_1_epoch": 19458,
+      "exposure_label": "closest available to Orpheus 1-epoch exposure (350 fewer presentations, 1.80%)"
+    },
+    {
+      "checkpoint": "checkpoint-epoch-1",
+      "path": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+      "sample_presentations": 38216,
+      "val_loss": 7.4973,
+      "n_val": 200,
+      "failure_rate": 0.0,
+      "nonempty_rate": 1.0,
+      "nonfinite_count": 0,
+      "cer_mean": 0.20955,
+      "cer_median": 0.20065,
+      "speaker_sim_mean": 0.62963,
+      "duration_ratio_mean": 1.229,
+      "abnormal_duration_rate": 0.0,
+      "mean_gen_seconds": 8.578,
+      "passes_hard_filters": true,
+      "exposure_delta_vs_orpheus": 18758,
+      "orpheus_presentations_1_epoch": 19458,
+      "exposure_label": "exceeds Orpheus 1-epoch exposure"
+    }
+  ],
+  "selection": {
+    "selected": "checkpoint-epoch-1",
+    "path": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+    "reason": "lowest validation CER (0.20955)",
+    "tied_candidates": [
+      "checkpoint-epoch-1"
+    ]
+  },
+  "backfill_note": "exposure_delta_vs_orpheus / exposure_label / orpheus_presentations_1_epoch were backfilled after the selection run; each is fully determined by sample_presentations, which was recorded live. No measured metric was recomputed or altered."
+}

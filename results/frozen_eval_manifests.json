@@ -1,0 +1,36 @@
+{
+  "frozen_at_utc": "2026-07-31T22:47:43.412530+00:00",
+  "purpose": "pin the exact manifest bytes every system generates from; prevents a repeat of the 61-sample drift",
+  "datasets": {
+    "in_domain": {
+      "source_path": "data/in_domain_manifest.csv",
+      "frozen_path": "data/frozen_v1/in_domain_manifest.csv",
+      "sha256": "7c43756ec52d49abdf6505aa96eace81f70864f50891a172803b68103a8866de",
+      "live_sha256": "7c43756ec52d49abdf6505aa96eace81f70864f50891a172803b68103a8866de",
+      "matches_live": true,
+      "n_rows": 400,
+      "n_duplicate_sample_ids": 0,
+      "n_with_finglish": 400
+    },
+    "challenge": {
+      "source_path": "data/challenge_manifest.csv",
+      "frozen_path": "data/frozen_v1/challenge_manifest.csv",
+      "sha256": "ab511ecc52ee3915fe246492ba72c955ee10011b080f7919a64ab52853e6fe28",
+      "live_sha256": "ab511ecc52ee3915fe246492ba72c955ee10011b080f7919a64ab52853e6fe28",
+      "matches_live": true,
+      "n_rows": 320,
+      "n_duplicate_sample_ids": 0,
+      "n_with_finglish": 320
+    },
+    "external": {
+      "source_path": "data/external_manifest.csv",
+      "frozen_path": "data/frozen_v1/external_manifest.csv",
+      "sha256": "b08e6e91aaa88b6622adb859385c2128e0796837e05475e21e41846787114a73",
+      "live_sha256": "b08e6e91aaa88b6622adb859385c2128e0796837e05475e21e41846787114a73",
+      "matches_live": true,
+      "n_rows": 500,
+      "n_duplicate_sample_ids": 0,
+      "n_with_finglish": 500
+    }
+  }
+}

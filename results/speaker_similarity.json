@@ -1,0 +1,73 @@
+{
+  "centroid": {
+    "n_utterances": 20,
+    "source": "in_domain held-out reference (SNAC codec reconstruction)",
+    "embedding_model": "speechbrain/spkrec-ecapa-voxceleb"
+  },
+  "reference_ceiling": {
+    "n": 380,
+    "mean": 0.7217361457792855,
+    "median": 0.7591959334759523,
+    "std": 0.12105193705112491,
+    "ci95": [
+      0.7095429021149219,
+      0.733971050110611
+    ]
+  },
+  "systems": {
+    "ours_orpheus_finglish": {
+      "n": 461,
+      "mean": 0.7630623208264478,
+      "median": 0.7773420257503901,
+      "std": 0.06742406238075728,
+      "ci95": [
+        0.7569280329296942,
+        0.7690470384094549
+      ]
+    },
+    "ours_orpheus_persian_script": {
+      "n": 400,
+      "mean": 0.7483505023070878,
+      "median": 0.7602077422098372,
+      "std": 0.06612228513199359,
+      "ci95": [
+        0.741844217918578,
+        0.7547770909786187
+      ]
+    },
+    "orpheus_base": {
+      "n": 400,
+      "mean": 0.28359349717839544,
+      "median": 0.28587606879459193,
+      "std": 0.06760670538386261,
+      "ci95": [
+        0.27690722796424344,
+        0.2902823634475101
+      ]
+    },
+    "ours_qwen3_tts_1.7b": {
+      "n": 400,
+      "mean": 0.61365938576975,
+      "median": 0.619575040524019,
+      "std": 0.046996422853347555,
+      "ci95": [
+        0.6090823714933019,
+        0.6181926607698689
+      ]
+    }
+  },
+  "excluded_systems": {
+    "mms_tts_fas": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "ours_orpheus_step400": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "ours_orpheus_step1000": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "ours_orpheus_step2000": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "ours_orpheus_step2600": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "xtts_v2": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)",
+    "persian_vits": "different speaker by design; cross-speaker similarity is not a quality metric (spec 28.6/28.8)"
+  },
+  "caveats": [
+    "Valid only for the single-speaker in-domain set; other datasets are NaN.",
+    "Reference audio is SNAC codec reconstruction, not the original waveform.",
+    "Cross-speaker similarity is never reported as a quality metric (spec 28.8)."
+  ]
+}

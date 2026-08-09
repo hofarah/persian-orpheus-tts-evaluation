@@ -1,0 +1,17 @@
+{
+  "n_utterances": 500,
+  "source": "RohanAiLab/persian_daily_news",
+  "domain": "Persian news articles",
+  "reference_audio": "none (text-only)",
+  "common_voice_attempted": true,
+  "common_voice_failure": "mozilla-foundation/common_voice_17_0 reports zero splits via the datasets server; fsicoli/common_voice_17_0 is script-based and not served. Neither yields transcripts without a large scripted download.",
+  "supports": [
+    "intelligibility_generalization"
+  ],
+  "does_not_support": [
+    "asr_floor",
+    "speaker_similarity",
+    "paired_prosody"
+  ],
+  "mean_chars": 112.328
+}

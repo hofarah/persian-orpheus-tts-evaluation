@@ -1,0 +1,42 @@
+{
+  "system": "ours_qwen3_tts_1.7b",
+  "checkpoint_name": "checkpoint-epoch-1",
+  "checkpoint_path": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+  "selection_reason": "lowest validation CER (0.20955)",
+  "model_safetensors_sha256": "01b5d06a237d4857a965d9a0fa2abaacf920a1901ed5429eaf25a95a031c4566",
+  "model_safetensors_bytes": 3833402520,
+  "config_sha256": "325b9a83568605629b4c692d37c3c37c258e931652676c56ff1ba56af4b1fa01",
+  "selected_without_test_results": true,
+  "selection_split": "held-out corpus tail (200 utterances), disjoint from in_domain / challenge / external",
+  "candidates": [
+    {
+      "checkpoint": "checkpoint-epoch-0",
+      "sample_presentations": 19108,
+      "exposure_delta_vs_orpheus": -350,
+      "val_loss": 7.54971,
+      "cer_mean": 0.2196,
+      "cer_median": 0.21734,
+      "speaker_sim_mean": 0.62739,
+      "failure_rate": 0.0,
+      "abnormal_duration_rate": 0.0,
+      "passes_hard_filters": true,
+      "orpheus_presentations_1_epoch": 19458,
+      "exposure_label": "closest available to Orpheus 1-epoch exposure (350 fewer presentations, 1.80%)"
+    },
+    {
+      "checkpoint": "checkpoint-epoch-1",
+      "sample_presentations": 38216,
+      "exposure_delta_vs_orpheus": 18758,
+      "val_loss": 7.4973,
+      "cer_mean": 0.20955,
+      "cer_median": 0.20065,
+      "speaker_sim_mean": 0.62963,
+      "failure_rate": 0.0,
+      "abnormal_duration_rate": 0.0,
+      "passes_hard_filters": true,
+      "orpheus_presentations_1_epoch": 19458,
+      "exposure_label": "exceeds Orpheus 1-epoch exposure"
+    }
+  ],
+  "backfill_note": "exposure_delta_vs_orpheus / exposure_label / orpheus_presentations_1_epoch were backfilled after the selection run; each is fully determined by sample_presentations, which was recorded live. No measured metric was recomputed or altered."
+}

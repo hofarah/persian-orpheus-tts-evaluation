@@ -1,0 +1,3 @@
+checkpoint,path,sample_presentations,val_loss,n_val,failure_rate,nonempty_rate,nonfinite_count,cer_mean,cer_median,speaker_sim_mean,duration_ratio_mean,abnormal_duration_rate,mean_gen_seconds,passes_hard_filters
+checkpoint-epoch-0,/work/checkpoints/qwen3_tts/checkpoint-epoch-0,19108,7.54971,200,0.0,1.0,0,0.2196,0.21734,0.62739,1.2319,0.0,8.338,True
+checkpoint-epoch-1,/work/checkpoints/qwen3_tts/checkpoint-epoch-1,38216,7.4973,200,0.0,1.0,0,0.20955,0.20065,0.62963,1.229,0.0,8.578,True

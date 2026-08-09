@@ -1,0 +1,214 @@
+{
+  "source": "results/generation_records.jsonl",
+  "contract": {
+    "ours_orpheus_finglish": "finglish_text",
+    "orpheus_base": "finglish_text",
+    "ours_orpheus_persian_script": "persian_text",
+    "mms_tts_fas": "persian_text",
+    "ours_qwen3_tts_1.7b": "finglish_text"
+  },
+  "systems": {
+    "mms_tts_fas": {
+      "expected_source_field": "persian_text",
+      "role": "primary",
+      "per_dataset": {
+        "challenge": {
+          "n": 320,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "external": {
+          "n": 500,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "in_domain": {
+          "n": 400,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        }
+      }
+    },
+    "orpheus_base": {
+      "expected_source_field": "finglish_text",
+      "role": "primary",
+      "per_dataset": {
+        "challenge": {
+          "n": 320,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "external": {
+          "n": 500,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "in_domain": {
+          "n": 400,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        }
+      }
+    },
+    "ours_orpheus_finglish": {
+      "expected_source_field": "finglish_text",
+      "role": "primary",
+      "per_dataset": {
+        "challenge": {
+          "n": 320,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "external": {
+          "n": 500,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "in_domain": {
+          "n": 400,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        }
+      }
+    },
+    "ours_orpheus_persian_script": {
+      "expected_source_field": "persian_text",
+      "role": "ablation_only",
+      "per_dataset": {
+        "challenge": {
+          "n": 320,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "external": {
+          "n": 500,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "in_domain": {
+          "n": 400,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        }
+      }
+    },
+    "ours_qwen3_tts_1.7b": {
+      "expected_source_field": "finglish_text",
+      "role": "primary",
+      "per_dataset": {
+        "challenge": {
+          "n": 320,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "external": {
+          "n": 500,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        },
+        "in_domain": {
+          "n": 400,
+          "n_persian_chars_in_input": 0,
+          "n_mismatched_vs_manifest": 0,
+          "n_empty_input": 0
+        }
+      }
+    }
+  },
+  "examples": {
+    "ours_orpheus_finglish": {
+      "challenge": [
+        "raah-aahan-e sarasari-ye keshvar dar haal-e tose'eh ast",
+        "nim saa'at pish tamaas gereft.",
+        "ajab daastaan-e jaalebi!",
+        "khoshbakhtaane hame chiz be khoobi pish raft",
+        "dar tool-e saal-haa-i ke dar aan shahr zendegi mikardam, doostaan-e besyaari peyda kardam ke hanooz ham pas az gozasht-e saal-haa baa aan-haa dar ertebat hastam"
+      ],
+      "external": [
+        "roosiye baarhaa e'laam karde ast ke be ta'ahhod-e khod dar enteghaal-e saamaane-haa-ye defaa'-e mooshaki-e S 300 be iran 'amal mikonad.",
+        "dorugh-e bozorg-e demokrasi va aazadi baa faraar-e Trump be zir-zamin-e kaakh-e siyaahash az tars-e mardom-e America afshaa shod.",
+        "vii beyaan kard: olgu-ye eslaami-ye iraani dar hoze-ye pishraft be onvaan-e yek naqshe-ye jaame' va kaamel matrah ast va be tamaami ab'aad-e maadi va ma'navi tavajjoh daarad.",
+        "mo'aven-e 'omrani-ye estaandaar-e Aazarbaijan-e Sharghi tasrih kard: modiriat-e ostaan niz haami-e harekat-haa-i baa roohiye-ye basiji ast va dar sharaayet-e konooni-e keshvar daulat niz bar hefz-e roohiye-ye basiji ta'kid daarad.",
+        "dar paayaan-e een marasem, hadayaa-ii az su-ye Sazmaan-e Lig-e Footbaal-e Iran va Bonyaad-e Shahid-e Enqelaab-e Eslami ehdaa shod."
+      ],
+      "in_domain": [
+        "baayad beporsim chi shode dar har sharaayete delmoon mikhahad be kaarmoon edaame bedim",
+        "mozoo'e digari ke kareshenas-e hoquqi-ye Mehmaan-e Novak be aan mipardazad hoquq-e khaanevaadeh ast va chand vajh aan raa ke az mohem-tarin mabahes-e hoquq-e khaanevaadeh mahsoub mishavad baraye mokhatabaan-e Novak sharh midahad",
+        "naqsh va ahammiyat-e baazi va asbaab-e baazi dar roshd va parvaresh va tose'e-ye mahaarat-haaye fardi va ejtema'i kodakaan bar kasi pooshideh nist",
+        "gorooh-eh omid daarad ke daanesh-aamoozaan va daaneshjoo-yaan khaahand tavaa nest az ghaaleb-haa-ye mokhtalef dastresi mesl-e safhe-khaan-haa barjaste negaar-haa va dar nahayat emkaan-e estefaade az goftaar bahreh bebarand",
+        "be toor kolli entezar miravad mas'oolaan-eh amr dar mogheiyaat-e een chenini naqdpazir bashand va se'eh-ye sadr bish'tari az khod neshaan dahand"
+      ]
+    },
+    "orpheus_base": {
+      "challenge": [
+        "saal-e 2024 milaadi barabar baa 1403 shamsi ast.",
+        "rasht",
+        "rang-e aabi-ye aasemaan besyaar zibaast.",
+        "agar emrooz baraaye aayande barnaamerizi nakonim, fardaa baa moshkelati roobero khahim shod ke hal kardan-e aan-haa besyaar doshvartar va porhazineh-tar khahad bood",
+        "kodoom yek az in do raa tarjih midahi?"
+      ],
+      "external": [
+        "be bayaan-e digar, dar matn-e asli bar khilaaf-e tarjome-ye ghalat aan, Iran mote'ahhed be ejra-ye tavafoqaat-e Zhenevo shode ast.",
+        "hamchenin yek toonel dar mahale-ye Baab Hood be samt-e manteqeh-ye Al-Souq al-Qadeem ke baraye taraddod-e terroristaa va niz enteghaal-e selaah va mohemaat be kaar mireft, dar amaliyat-e niruhhaa-ye arteshe Soo-rii manhedam shod.",
+        "ba'd az piroozi-ye enqelaab-e eslaami masleh-e haj hamvareh jozv-e avvalin takidat-e Emam (rahmat-ullah alayh) bood.",
+        "Elyaas farmandeh-ye dasteh bood va dar pishaani-ye jaadeh jaayi ke tanhaa 60 metr baa doshman faasle daasht mostaqer shodim.",
+        "21 nafar az 23 tahleelgar-e sherkat konande dar nazaarsanji-ye Bloomberg pishbini karde-and ke tavaafoghi dar neshast-e hafte-ye aayande-ye aljazeer be dast nakhaahad aamad"
+      ],
+      "in_domain": [
+        "agar che een afraad momken ast be zaaher-e tafavot haayi nesbat be digar-e aqshaare jaame'e daashteh baashand vali haq-e mosallam-e tamaami aan haast ke betavaanand maanand-e digaraan az emkaanaat-e mojood dar ab'aad-e mokhtalef estefaade konand",
+        "har kodoom-e maan be ye shekl baa maajra movaaje shodim",
+        "oo taa be haal do 'asaa ravaaneh baazaar karde ast",
+        "tin eejr ke een raa goft baaqi bache-haa ham ta'yid kardand ke een faaj'eh-ye 'azim be dalil-e koori ettefaq oftadeh va cheghadr kur-haa badbakht-and",
+        "be gofte-ye Golaareh 'Abbasi avalin film dar mo'asseseh-ye farhangi-ye Raash-e Tehraan be shekli neemeh-e khosoosi va baa hozoor-e hodood-e shast fard-e naa binaa ekraan shod"
+      ]
+    },
+    "ours_qwen3_tts_1.7b": {
+      "challenge": [
+        "muzee-ye melli ke dar markaz-e shahr vaghe' shode ast, majmu'e-i arzeshmand az aasaare baastaani raa dar khod jaay dada va hame-ruze pazir-yaa-ye baazdidkonandegan ast",
+        "een dastgaah qaabel-e etemaad va kam-masraf ast",
+        "namaayeshgah-e ketaab emsaal baa esteqbaal-e gostardeh-i rooberoo shod.",
+        "manzurat raa daghigh-tar tozih midahi?",
+        "barg-haa-ye deraakhtaan-e paaeizi zard shode'and"
+      ],
+      "external": [
+        "Afshid ke dar mosaabeghaat-e lig-e nojavanaan-e Qom dar taabestaan va paayiz-e 92 pas az tim-e nojavanaan-e Safir-e Goftemaan be maqam-e naaeb-e ghahramaani basandeh kard be onvaan-e sahmieh-ye aazaad dar mosaabeghaat-e nojavanaan-e keshvar haazer ast.",
+        "taa saal-e 2030 dastresi kaamel va mo'asser be eshteghaale va kaar-e shaayeste baraye tamaame zanaan va mardaan, az jomle afraad-e javaan va ashkhaas baa naatavaani-haa (ma'loolaan) baa paardakhti-ye mosaaavi arzesh-e kaari.",
+        "Eralaki Gariabashvili, nokhost-vazir-e Gorjestaan elam kard ke yek setaad-e vaz'iyat-e ezteraari baraay-e kontrol-e khesarat-haa va ehyaay-e sharaayet ijad shode ast",
+        "vaghean eenhaa dar ealaan ke saal-e navaad o panj ast paaberahneh miravand",
+        "chizi ke motaasefaneh gerybaan-e jashnvarehaa-ye maa raa gerefteh."
+      ],
+      "in_domain": [
+        "hamchenin toor-e tafrihi-ye anjoman az taarikh-e bist o hashtom-e aabaan taa dovvom-e aazar baa hozoor-e panjah o panj nafar az a'zaa-ye anjoman dar ordugaah-e Habib ibn-e Mazaaher-e Tonkaabun bargozar shod",
+        "jaaleb aanke mojoodi-e hesab-haa saalaaneh shaarez mishavad",
+        "chetour mitavani dar een khordaad-e porkhaatereh aasoodeh bekhaabi dar haali ke farzandahaa-ye kort dar gir o daar-e emtehaan daadan va monshee peyda kardan baashand",
+        "uuna vaghti barname-ye noh maah-e unjaa ro tamoom kardand kheyli az ghabl behtar shode boodand",
+        "een servis yek dore-ye aazmaayeshi-ye raayegaan daarad amma ba'd az gozasht-e een dore baraye estefaade az aan baayad maahee dah dollar bepardazid"
+      ]
+    }
+  },
+  "primary_comparison_systems": [
+    "mms_tts_fas",
+    "orpheus_base",
+    "ours_orpheus_finglish",
+    "ours_qwen3_tts_1.7b"
+  ],
+  "excluded_from_primary_comparison": [
+    "ours_orpheus_persian_script"
+  ],
+  "total_violations": 0,
+  "verdict": "PASS"
+}

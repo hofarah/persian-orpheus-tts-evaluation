@@ -1,0 +1,279 @@
+{
+  "verdict": "TRAINING SETS ARE NOT IDENTICAL",
+  "orpheus": {
+    "n_samples": 19458,
+    "evidence": [
+      "finetune-orpheus.py loads split='train' with no filtering and no train/test split; the full dataset is passed to Trainer",
+      "trainer_state.json: global_step=4865, epochs=1.0, batch=1, grad_accum=4 -> 19458/4 = 4864.5 -> 4865 steps, consistent only with the full corpus"
+    ],
+    "trained_on_the_150_short_rows": true,
+    "trained_on_the_200_validation_rows": true,
+    "sample_presentations_1_epoch": 19458
+  },
+  "qwen": {
+    "n_train_samples": 19108,
+    "n_validation_held_out": 200,
+    "n_excluded_short_text": 150,
+    "sample_presentations_1_epoch": 19108
+  },
+  "difference": {
+    "samples_fewer": 350,
+    "samples_fewer_pct": 1.799,
+    "composition": {
+      "held_out_for_checkpoint_selection": 200,
+      "excluded_unusable_transcript": 150
+    },
+    "presentations_fewer_per_epoch": 350
+  },
+  "buckets": {
+    "qwen_train": {
+      "n": 19108,
+      "audio_hours": 50.6776,
+      "mean_duration_s": 9.548,
+      "median_duration_s": 8.479,
+      "min_duration_s": 0.36,
+      "max_duration_s": 29.915
+    },
+    "qwen_validation_heldout": {
+      "n": 200,
+      "audio_hours": 0.6156,
+      "mean_duration_s": 11.081,
+      "median_duration_s": 9.838,
+      "min_duration_s": 3.159,
+      "max_duration_s": 29.795
+    },
+    "excluded_short_text": {
+      "n": 150,
+      "audio_hours": 0.4308,
+      "mean_duration_s": 10.339,
+      "median_duration_s": 9.099,
+      "min_duration_s": 0.44,
+      "max_duration_s": 28.715
+    },
+    "orpheus_full_corpus": {
+      "n": 19458,
+      "audio_hours": 51.7239,
+      "mean_duration_s": 9.57,
+      "median_duration_s": 8.518,
+      "min_duration_s": 0.36,
+      "max_duration_s": 29.915
+    }
+  },
+  "excluded_row_analysis": {
+    "n": 150,
+    "n_with_audio_over_0p5s": 148,
+    "interpretation": "These rows pair real audio (mean 10.3 s) and intact Persian text (111-327 chars) with a Finglish transcript of 0-2 characters. ROOT CAUSE IDENTIFIED: sorting the excluded rows by corpus index and concatenating their transcripts reconstructs the literal string 'An error occurred: l' -- exactly 20 characters -- repeated across six contiguous runs of exactly 20 rows. dataset_finglish_generator.ipynb calls ds.map(proc, batched=True, batch_size=20); when the transliteration API failed, persian_sentences_to_finglish returned the error STRING instead of a list, and HuggingFace's batched map distributed it one character per row across the 20-row batch. This is a SECOND, distinct fault from the bare `except:` that produced the Persian-script contamination. The audio and the Persian text are fine; only the Finglish column was destroyed.",
+    "root_cause": "HF datasets map(batched=True, batch_size=20) character-scattering an API error string",
+    "reconstructed_error_string": "An error occurred: l",
+    "affected_runs": "6 contiguous runs of 20 rows + 4 isolated rows",
+    "decision": "Excluded from Qwen training. NOT added back merely to force numerical parity, per instruction: they cannot support a valid text-to-speech mapping. Orpheus's exposure to them is recorded as a genuine difference instead.",
+    "text_length_histogram": {
+      "0": 22,
+      "1": 125,
+      "2": 3
+    },
+    "examples": [
+      {
+        "sample_id": "train_00135",
+        "duration_s": 0.4799,
+        "text": "ا",
+        "text_len": 1,
+        "persian_text_len": 1,
+        "has_audio_over_0p5s": false
+      },
+      {
+        "sample_id": "train_00354",
+        "duration_s": 14.5975,
+        "text": "A",
+        "text_len": 1,
+        "persian_text_len": 177,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00355",
+        "duration_s": 10.3983,
+        "text": "n",
+        "text_len": 1,
+        "persian_text_len": 132,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00356",
+        "duration_s": 19.7967,
+        "text": "",
+        "text_len": 0,
+        "persian_text_len": 238,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00357",
+        "duration_s": 15.1175,
+        "text": "e",
+        "text_len": 1,
+        "persian_text_len": 193,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00358",
+        "duration_s": 13.1578,
+        "text": "r",
+        "text_len": 1,
+        "persian_text_len": 144,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00359",
+        "duration_s": 22.3962,
+        "text": "r",
+        "text_len": 1,
+        "persian_text_len": 240,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00360",
+        "duration_s": 17.757,
+        "text": "o",
+        "text_len": 1,
+        "persian_text_len": 210,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00361",
+        "duration_s": 10.5182,
+        "text": "r",
+        "text_len": 1,
+        "persian_text_len": 111,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00362",
+        "duration_s": 12.7178,
+        "text": "",
+        "text_len": 0,
+        "persian_text_len": 147,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00363",
+        "duration_s": 14.7175,
+        "text": "o",
+        "text_len": 1,
+        "persian_text_len": 159,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00364",
+        "duration_s": 27.9952,
+        "text": "c",
+        "text_len": 1,
+        "persian_text_len": 327,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00365",
+        "duration_s": 8.7185,
+        "text": "c",
+        "text_len": 1,
+        "persian_text_len": 97,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00366",
+        "duration_s": 11.918,
+        "text": "u",
+        "text_len": 1,
+        "persian_text_len": 138,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00367",
+        "duration_s": 21.0365,
+        "text": "r",
+        "text_len": 1,
+        "persian_text_len": 256,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00368",
+        "duration_s": 10.0783,
+        "text": "r",
+        "text_len": 1,
+        "persian_text_len": 128,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00369",
+        "duration_s": 14.8775,
+        "text": "e",
+        "text_len": 1,
+        "persian_text_len": 172,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00370",
+        "duration_s": 8.7585,
+        "text": "d",
+        "text_len": 1,
+        "persian_text_len": 104,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00371",
+        "duration_s": 7.2388,
+        "text": ":",
+        "text_len": 1,
+        "persian_text_len": 83,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00372",
+        "duration_s": 14.9175,
+        "text": "",
+        "text_len": 0,
+        "persian_text_len": 168,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_00373",
+        "duration_s": 14.9975,
+        "text": "l",
+        "text_len": 1,
+        "persian_text_len": 182,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_01282",
+        "duration_s": 0.5599,
+        "text": "ji",
+        "text_len": 2,
+        "persian_text_len": 2,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_01283",
+        "duration_s": 0.4399,
+        "text": "ji",
+        "text_len": 2,
+        "persian_text_len": 2,
+        "has_audio_over_0p5s": false
+      },
+      {
+        "sample_id": "train_03717",
+        "duration_s": 20.1166,
+        "text": "A",
+        "text_len": 1,
+        "persian_text_len": 236,
+        "has_audio_over_0p5s": true
+      },
+      {
+        "sample_id": "train_03718",
+        "duration_s": 14.5175,
+        "text": "n",
+        "text_len": 1,
+        "persian_text_len": 180,
+        "has_audio_over_0p5s": true
+      }
+    ]
+  },
+  "reporting_rule": "Do not describe the Qwen and Orpheus training sets as identical. They share 19,108 of 19,458 rows byte-for-byte; Orpheus saw an additional 350 rows (200 later held out by Qwen for checkpoint selection + 150 with unusable transcripts)."
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "sample_id": "demo_00",
+    "input_text": "man faatemeh hastam",
+    "model": "ours_qwen3_tts_1.7b",
+    "checkpoint": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+    "generation_seconds": 1.28,
+    "success": true,
+    "audio_path": "demo_output/ours_qwen3_tts_1.7b/demo_00.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 2.0,
+    "real_time_factor": 0.641,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "من فادمه هستم.",
+    "asr_language": "de",
+    "asr_language_confidence": 0.0
+  },
+  {
+    "sample_id": "demo_01",
+    "input_text": "man fatemeh hastam",
+    "model": "ours_qwen3_tts_1.7b",
+    "checkpoint": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+    "generation_seconds": 1.05,
+    "success": true,
+    "audio_path": "demo_output/ours_qwen3_tts_1.7b/demo_01.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 2.08,
+    "real_time_factor": 0.505,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "من فاطمه هستم",
+    "asr_language": "de",
+    "asr_language_confidence": 0.0
+  },
+  {
+    "sample_id": "demo_02",
+    "input_text": "esmet chie azizam?",
+    "model": "ours_qwen3_tts_1.7b",
+    "checkpoint": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+    "generation_seconds": 1.36,
+    "success": true,
+    "audio_path": "demo_output/ours_qwen3_tts_1.7b/demo_02.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 2.56,
+    "real_time_factor": 0.533,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "اسمت چی عزیزم؟",
+    "asr_language": "la",
+    "asr_language_confidence": 0.0662
+  }
+]

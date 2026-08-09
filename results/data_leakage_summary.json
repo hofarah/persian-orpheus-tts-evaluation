@@ -1,0 +1,29 @@
+{
+  "in_domain_manifest": {
+    "n_rows": 400,
+    "clean": 400,
+    "overlap": 0,
+    "overlap_rate": 0.0
+  },
+  "external_manifest": {
+    "n_rows": 500,
+    "clean": 500,
+    "overlap": 0,
+    "overlap_rate": 0.0
+  },
+  "challenge_manifest": {
+    "n_rows": 320,
+    "clean": 319,
+    "overlap": 1,
+    "overlap_rate": 0.00313,
+    "exact_persian": 1,
+    "normalized_persian": 1,
+    "relaxed_persian": 1,
+    "collapsed_persian": 1
+  },
+  "source_level": {
+    "rule": "held-out row index must be >= 19458",
+    "violations": 0,
+    "violating_sample_ids": []
+  }
+}

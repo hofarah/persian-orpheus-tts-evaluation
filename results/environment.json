@@ -1,0 +1,32 @@
+{
+  "os": "Linux-5.15.0-171-generic-x86_64-with-glibc2.35",
+  "python_version": "3.11.10",
+  "cpu": "x86_64",
+  "cpu_count": 28,
+  "ram_gb": 67.2,
+  "gpu": {
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 3090 Ti",
+    "total_memory_gb": 23.68,
+    "capability": "8.6",
+    "cuda_version": "12.4",
+    "device_count": 1
+  },
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "transformers": "4.55.4",
+    "peft": "0.17.1",
+    "snac": "1.2.1",
+    "librosa": "0.11.0",
+    "soundfile": "0.14.0",
+    "numpy": "2.1.2",
+    "scipy": "1.17.1",
+    "pandas": "3.0.5",
+    "speechbrain": "1.1.0",
+    "jiwer": "4.0.0",
+    "matplotlib": "3.11.1",
+    "huggingface_hub": "0.36.2"
+  },
+  "git_commit": null,
+  "hostname": "187ff53181f4"
+}

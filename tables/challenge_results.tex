@@ -1,0 +1,24 @@
+% Auto-generated -- do not edit by hand.
+\begin{table}[t]
+\centering
+\caption{Challenge-set character error rate under five aggregations, with and without the \texttt{short\_ambiguous} category.}
+\label{tab:challenge}
+\begin{threeparttable}
+\begin{tabular}{lrrrcrrrr}
+\toprule
+ & \multicolumn{5}{c}{all categories} & \multicolumn{3}{c}{excl.\ short\_ambiguous} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-9}
+System & corpus & median & macro & 95\% CI (macro) & \%$>$1 & corpus & median & \%$>$1 \\
+\midrule
+mms\_tts\_fas & 0.203 & 0.217 & 0.314 & [0.260, 0.380] & 2.2 & 0.197 & 0.211 & 0.0 \\
+ours\_qwen3\_tts\_1.7b & 0.250 & 0.240 & 0.288 & [0.265, 0.314] & 0.9 & 0.249 & 0.237 & 0.0 \\
+ours\_orpheus\_finglish & 0.267 & 0.132 & 1.921 & [0.293, 4.311] & 2.8 & 0.157 & 0.130 & 1.0 \\
+orpheus\_base & 0.341 & 0.333 & 0.385 & [0.325, 0.493] & 0.6 & 0.339 & 0.333 & 0.0 \\
+ours\_orpheus\_persian\_script & 0.575 & 0.484 & 1.664 & [0.900, 2.617] & 6.6 & 0.506 & 0.474 & 3.0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Corpus-level CER (total edits / total reference characters) is the primary figure. The macro mean is included so that its distortion is visible: challenge references span 2--200 characters, and a hallucinated transcription against a two-character reference can produce a CER above 100. \%$>$1 is the fraction of utterances needing more than one edit per reference character. Bootstrap CIs resample sentences, preserving pairing across systems. Repetition failures are retained here and counted in the failure analysis.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

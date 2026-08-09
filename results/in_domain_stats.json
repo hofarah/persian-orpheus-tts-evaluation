@@ -1,0 +1,12 @@
+{
+  "n_utterances": 400,
+  "total_seconds": 2994.0,
+  "total_minutes": 49.9,
+  "mean_seconds": 7.49,
+  "held_out_pool_size": 15620,
+  "boundary_buffer_rows": 300,
+  "speaker_count": 1,
+  "reference_audio": "snac_codec_reconstruction",
+  "source_corpus": "David-ger/tts-orpheus-persian",
+  "split_rule": "contiguous 55% prefix used for training; evaluation drawn from the remainder (source-level, not random utterance)"
+}

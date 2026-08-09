@@ -1,0 +1,21 @@
+{
+  "ours_qwen3_tts_1.7b": {
+    "model_id": "ours_qwen3_tts_1.7b",
+    "native_sample_rate": 24000,
+    "checkpoint": "/work/checkpoints/qwen3_tts/checkpoint-epoch-1",
+    "init_checkpoint": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "requested_checkpoint": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "init_deviation_reason": "CustomVoice is the OUTPUT format of the official SFT script (sft_12hz.py sets tts_model_type=custom_voice and writes spk_id={name:3000}); Base is the documented FT target.",
+    "architecture": "Qwen3-TTS 12Hz multi-codebook LM",
+    "audio_tokenizer": "Qwen/Qwen3-TTS-Tokenizer-12Hz",
+    "speaker": "fa_female1",
+    "speaker_mechanism": "dedicated embedding slot 3000 + ref_audio (vs Orpheus's 'female1:' prompt tag)",
+    "input_form": "finglish",
+    "tuning_method": "full fine-tuning (~1.93B trainable params; the official trainer has no LoRA path)",
+    "dtype": "torch.bfloat16",
+    "attn_implementation": "sdpa",
+    "seed": 3407,
+    "load_time_seconds": 1.0677497700089589,
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,24 @@
+% Auto-generated -- do not edit by hand.
+\begin{table}[t]
+\centering
+\caption{Main comparison across all evaluation sets.}
+\label{tab:main}
+\begin{threeparttable}
+\begin{tabular}{llllrrrrrrrrr}
+\toprule
+ & & & & & \multicolumn{2}{c}{CER $\downarrow$} & & & & & \\
+\cmidrule(lr){6-7}
+System & Arch. & Persian data & Adapt. & Params & in-dom. & chall. & WER & MOS$_p$ & LID & Spk.\ sim & RTF & Fail\% \\
+\midrule
+ours\_orpheus\_finglish & Orpheus-3B & 50.79 h & LoRA r=64 & 3.2B (60M tr.) & 0.103 & 0.267 & 0.367 & -- & 0.967 & 0.763 & 1.50 & 0.0 \\
+REFERENCE\_codec & SNAC recon. & -- & -- & -- & 0.144 & -- & 0.407 & -- & 0.948 & 0.722 & -- & 0.0 \\
+mms\_tts\_fas & VITS & MMS corpus & full & 36M & 0.136 & 0.203 & 0.449 & -- & 0.980 & -- & 0.01 & 0.0 \\
+ours\_qwen3\_tts\_1.7b & Qwen3-TTS 12Hz & 50.68 h & full FT & 1.93B & 0.222 & 0.250 & 0.610 & -- & 0.576 & 0.614 & 0.51 & 0.0 \\
+orpheus\_base & Orpheus-3B & none & none & 3.2B & 0.418 & 0.341 & 0.816 & -- & 0.030 & 0.284 & 1.09 & 0.0 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Primary comparison. The Persian-script arm is an input-representation \emph{ablation} and is reported in Table~\ref{tab:ablation}, not here. CER is reported separately for the in-domain and challenge sets; pooling them would compare a two-set system average against a reference that exists only in-domain. CER/WER are \emph{corpus-level} (total edits / total reference units), the length-weighted definition; a macro average is unstable here because reference lengths span two orders of magnitude. Lower is better. MOS$_p$ is \emph{predicted} MOS and is not human MOS. LID is the fraction identified as Persian by Whisper. Speaker similarity is defined only for the single-speaker in-domain set. \textbf{ours\_qwen3\_tts\_1.7b is not method-matched to the Orpheus systems}: it uses full fine-tuning (1{,}928{,}677{,}440 trainable parameters) because the official Qwen trainer has no LoRA path, versus roughly 60M for the Orpheus LoRA, and it trained on 19{,}108 rows versus 19{,}458. -- denotes a metric that is not applicable or was not computed.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

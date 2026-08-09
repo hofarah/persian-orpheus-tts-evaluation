@@ -1,0 +1,321 @@
+sample_id,category,persian_text,finglish_text,normalized_persian_text,expected_language,difficulty,notes
+challenge_0000,everyday_news,امروز هوا بسیار مطبوع و دلپذیر است.,emruz havaa besyaar matboo' va delpazir ast.,امروز هوا بسیار مطبوع و دلپذیر است.,fa,easy,simple declarative
+challenge_0001,everyday_news,قطار ساعت هفت صبح از ایستگاه حرکت می‌کند.,qetaar sa'at-e haft sobh az istgaah harekat mikonad.,قطار ساعت هفت صبح از ایستگاه حرکت می کند.,fa,easy,time + motion verb
+challenge_0002,everyday_news,وزیر اقتصاد در نشست خبری امروز از برنامه‌های جدید خبر داد.,vazir-e eqtesaad dar neshaste khabari-e emruz az barnameh haa-ye jadid khabar daad.,وزیر اقتصاد در نشست خبری امروز از برنامه های جدید خبر داد.,fa,medium,news register
+challenge_0003,everyday_news,بارش برف در استان‌های شمالی کشور ادامه دارد.,baaresh-e barf dar ostaanhaa-ye shomaali-ye keshvar edaame daarad.,بارش برف در استان های شمالی کشور ادامه دارد.,fa,easy,weather bulletin
+challenge_0004,everyday_news,کتابخانه‌ی مرکزی شهر از فردا بازگشایی می‌شود.,ketaabkhane-ye markazi-ye shahr az fardaa baazgoshaayi mishavad.,کتابخانه ی مرکزی شهر از فردا بازگشایی می شود.,fa,medium,ezafe + passive
+challenge_0005,everyday_news,مردم برای شرکت در انتخابات به پای صندوق‌های رأی رفتند.,mardom baraye sherkat dar entekhabaat be paaye sandoogh haa-ye raay raftand.,مردم برای شرکت در انتخابات به پای صندوق های رای رفتند.,fa,medium,hamza + plural
+challenge_0006,everyday_news,تیم ملی فوتبال ایران در بازی دوستانه به پیروزی رسید.,tim-e melli-ye footbaal-e iran dar baazi-ye doostaanseh be piroozi reside.,تیم ملی فوتبال ایران در بازی دوستانه به پیروزی رسید.,fa,easy,sports news
+challenge_0007,everyday_news,قیمت مسکن در مناطق مرکزی شهر افزایش یافته است.,ghimat-e maskan dar mantaqeh haa-ye markazi-ye shahr afzaayesh yaafte ast.,قیمت مسکن در مناطق مرکزی شهر افزایش یافته است.,fa,medium,present perfect
+challenge_0008,everyday_news,دانشجویان امروز در سالن اجتماعات گرد هم آمدند.,daaneshjuvaan-e emruz dar saal-e ejtema'aat gard-e ham aamadan.,دانشجویان امروز در سالن اجتماعات گرد هم آمدند.,fa,easy,compound verb
+challenge_0009,everyday_news,پزشکان توصیه می‌کنند روزانه آب کافی بنوشید.,pezeshkaan tosvieh mikonand roozane aab-e kaafi benooshid.,پزشکان توصیه می کنند روزانه آب کافی بنوشید.,fa,easy,advice register
+challenge_0010,everyday_news,این پروژه با همکاری چند شرکت خصوصی اجرا شد.,in proje ba hamkaari-ye chand sherkat-e khosusi ejraa shod.,این پروژه با همکاری چند شرکت خصوصی اجرا شد.,fa,easy,passive past
+challenge_0011,everyday_news,خبرگزاری رسمی از توافق دو کشور خبر داد.,khabargozari-ye rasmi az tavafoq-e do keshvar khabar daad.,خبرگزاری رسمی از توافق دو کشور خبر داد.,fa,medium,news attribution
+challenge_0012,everyday_news,ترافیک سنگین در بزرگراه‌های پایتخت گزارش شده است.,terafik-e sangin dar bozorgraah haa-ye paayetakht gozaresh shode ast.,ترافیک سنگین در بزرگراه های پایتخت گزارش شده است.,fa,medium,compound noun
+challenge_0013,everyday_news,کارگران کارخانه خواستار افزایش دستمزد شدند.,kaargaraan-e kaarkhaane khaastaar-e afzaayesh-e dastmozd shodand.,کارگران کارخانه خواستار افزایش دستمزد شدند.,fa,medium,formal register
+challenge_0014,everyday_news,نمایشگاه کتاب امسال با استقبال گسترده‌ای روبه‌رو شد.,namaayeshgah-e ketaab emsaal baa esteqbaal-e gostardeh-i rooberoo shod.,نمایشگاه کتاب امسال با استقبال گسترده ای روبه رو شد.,fa,hard,ZWNJ in روبه‌رو
+challenge_0015,everyday_news,مدرسه‌ها به دلیل آلودگی هوا تعطیل اعلام شدند.,madresehaa be dalil-e aloodegi-e havaa ta'til e'laam shodand.,مدرسه ها به دلیل آلودگی هوا تعطیل اعلام شدند.,fa,medium,causal clause
+challenge_0016,everyday_news,او هر روز صبح در پارک نزدیک خانه می‌دود.,oo har rooz sobh dar paark-e nazdik-e khaane midavad.,او هر روز صبح در پارک نزدیک خانه می دود.,fa,easy,habitual present
+challenge_0017,everyday_news,سازمان هواشناسی نسبت به وزش باد شدید هشدار داد.,saazmaan-e havaashenaasi nesbat be vazesh-e baad-e shadid hoshdaar daad.,سازمان هواشناسی نسبت به وزش باد شدید هشدار داد.,fa,medium,institutional name
+challenge_0018,everyday_news,برنامه‌ی تلویزیونی شب گذشته بیننده‌های زیادی داشت.,barname-ye televizioni-ye shab-e gozaashte beynandegaan-e ziyaadi daad.,برنامه ی تلویزیونی شب گذشته بیننده های زیادی داشت.,fa,medium,ezafe + plural
+challenge_0019,everyday_news,محصولات کشاورزی این منطقه به خارج از کشور صادر می‌شود.,mahsoolaat-e keshavarzi in mantaqe be khaarej az keshvar saade mishavad.,محصولات کشاورزی این منطقه به خارج از کشور صادر می شود.,fa,medium,long NP
+challenge_0020,everyday_news,در جلسه‌ی امروز درباره‌ی بودجه‌ی سال آینده گفت‌وگو شد.,dar jalesa-ye emrooz darb-e budje-ye saal-e aayandeh goftogoo shod,در جلسه ی امروز درباره ی بودجه ی سال آینده گفت وگو شد.,fa,hard,three ezafes + ZWNJ
+challenge_0021,everyday_news,بیمارستان جدید با ظرفیت دویست تخت افتتاح شد.,bimaarestaan-e jadid baa zarfiyat-e devist takht eftahta shod,بیمارستان جدید با ظرفیت دویست تخت افتتاح شد.,fa,medium,number in words
+challenge_0022,everyday_news,او نامه را روی میز گذاشت و از اتاق بیرون رفت.,oo naameh raa rooye miz gozaasht va az otaagh biroon raft,او نامه را روی میز گذاشت و از اتاق بیرون رفت.,fa,easy,coordinated clauses
+challenge_0023,everyday_news,گزارش‌ها حاکی از بهبود وضعیت اقتصادی است.,gozaareh-haa haakiy az behbood-e vaz'iyat-e eqtesaadi ast,گزارش ها حاکی از بهبود وضعیت اقتصادی است.,fa,medium,Arabic-origin حاکی
+challenge_0024,everyday_news,همسایه‌ها برای کمک به خانواده‌ی آسیب‌دیده جمع شدند.,hamsaayeh-haa baraaye komak be khaanevaade-ye aasiib-dideh jam' shodand,همسایه ها برای کمک به خانواده ی آسیب دیده جمع شدند.,fa,hard,multiple ZWNJ
+challenge_0025,everyday_news,فروشگاه از ساعت نه صبح تا نه شب باز است.,forooshgaah az sa'at-e noh sobh taa noh shab baaz ast,فروشگاه از ساعت نه صبح تا نه شب باز است.,fa,easy,opening hours
+challenge_0026,everyday_news,دولت لایحه‌ی جدیدی به مجلس ارائه کرد.,dowlat laayihe-ye jadid-i be majles eraa' kard,دولت لایحه ی جدیدی به مجلس ارائه کرد.,fa,medium,legislative register
+challenge_0027,everyday_news,کودکان در حیاط مدرسه مشغول بازی بودند.,koodakaan dar hayaate madreseh mashghool-e baazi boodand,کودکان در حیاط مدرسه مشغول بازی بودند.,fa,easy,past progressive
+challenge_0028,everyday_news,این فیلم جوایز متعددی در جشنواره‌های جهانی دریافت کرد.,in film javaayez-e mota'addedi dar jashnvaarhe-ye jahaani daryaft kard,این فیلم جوایز متعددی در جشنواره های جهانی دریافت کرد.,fa,medium,cultural register
+challenge_0029,everyday_news,راه‌آهن سراسری کشور در حال توسعه است.,raah-aahan-e sarasari-ye keshvar dar haal-e tose'eh ast,راه آهن سراسری کشور در حال توسعه است.,fa,hard,ZWNJ in راه‌آهن
+challenge_0030,everyday_news,مسافران پرواز تهران مشهد در فرودگاه منتظر ماندند.,mosaafaraan-e parvaaz-e tehraan mashhad dar foroodgaah montazer maandand,مسافران پرواز تهران مشهد در فرودگاه منتظر ماندند.,fa,medium,city pair
+challenge_0031,everyday_news,پژوهشگران روش تازه‌ای برای درمان این بیماری یافتند.,pazhooheshgaraane rosh-e tazeh-i baraaye darman-e een bimari yaftand,پژوهشگران روش تازه ای برای درمان این بیماری یافتند.,fa,medium,ژ phoneme
+challenge_0032,everyday_news,نرخ بیکاری در فصل بهار کاهش یافت.,nerkh-e bikaari dar fasl-e bahaar kaahesh yaft,نرخ بیکاری در فصل بهار کاهش یافت.,fa,easy,economic term
+challenge_0033,everyday_news,او با لبخند به من نگاه کرد و چیزی نگفت.,oo baa labkhand be man negaah kard va chizi nagoft,او با لبخند به من نگاه کرد و چیزی نگفت.,fa,easy,narrative
+challenge_0034,everyday_news,شهرداری طرح تازه‌ای برای فضای سبز اعلام کرد.,shahrdaari tarh-e tazeh-i baraaye fazaay-e sabz e'laam kard,شهرداری طرح تازه ای برای فضای سبز اعلام کرد.,fa,medium,municipal register
+challenge_0035,everyday_news,آموزش و پرورش تقویم سال تحصیلی را منتشر کرد.,aamoozesh va parvaresh taghvim-e saal-e tahsili raa montasher kard,آموزش و پرورش تقویم سال تحصیلی را منتشر کرد.,fa,medium,institution + و
+challenge_0036,everyday_news,باران دیشب باعث آبگرفتگی چند خیابان شد.,baaraan-e dishab ba'es-e aabgereftegi-ye chand khiabaan shod,باران دیشب باعث آبگرفتگی چند خیابان شد.,fa,medium,compound noun
+challenge_0037,everyday_news,کارشناسان درباره‌ی پیامدهای این تصمیم اختلاف نظر دارند.,kaarshenasaan darbari-ye payaamadh-ha-ye een tasmim ekhtelaaf-e nazar daarand,کارشناسان درباره ی پیامدهای این تصمیم اختلاف نظر دارند.,fa,hard,abstract nouns
+challenge_0038,everyday_news,مغازه‌های این خیابان تا دیروقت باز هستند.,maghaazeh-haa-ye een khiabaan taa dirvaght baaz hastand,مغازه های این خیابان تا دیروقت باز هستند.,fa,medium,colloquial-leaning
+challenge_0039,everyday_news,او پس از سال‌ها دوری به وطن بازگشت.,oo pas az saal-haa doori be vatan baazgasht,او پس از سال ها دوری به وطن بازگشت.,fa,medium,literary register
+challenge_0040,question,حال شما چطور است؟,haal-e shomaa chetor ast?,حال شما چطور است?,fa,easy,formal yes/no-ish
+challenge_0041,question,کجا می‌روی؟,kojaa mi-ravi?,کجا می روی?,fa,easy,wh-question
+challenge_0042,question,چرا دیروز به جلسه نیامدی؟,cheraa dirooz be jalseh neyaamadi?,چرا دیروز به جلسه نیامدی?,fa,medium,"why-question, negation"
+challenge_0043,question,این کتاب را از کجا خریدی؟,in ketaab raa az kojaa kharidi?,این کتاب را از کجا خریدی?,fa,easy,wh + past
+challenge_0044,question,آیا فردا تعطیل است؟,aayaa fardaa ta'til ast?,آیا فردا تعطیل است?,fa,easy,آیا particle
+challenge_0045,question,چند نفر در این جلسه شرکت کردند؟,chand nafar dar in jalseh sherkat kardand?,چند نفر در این جلسه شرکت کردند?,fa,medium,quantity question
+challenge_0046,question,شما اهل کدام شهر هستید؟,shomaa ahl-e kodoom shahr hastid?,شما اهل کدام شهر هستید?,fa,easy,polite wh
+challenge_0047,question,می‌توانی کمی بلندتر صحبت کنی؟,mitavaani kami bolandtar sohbat koni?,می توانی کمی بلندتر صحبت کنی?,fa,medium,modal request
+challenge_0048,question,ساعت چند قرار داریم؟,sa'at chand gharar daarim?,ساعت چند قرار داریم?,fa,easy,time question
+challenge_0049,question,نظرت درباره‌ی این پیشنهاد چیست؟,nazarat darb-aa-ye een pishnehad chist?,نظرت درباره ی این پیشنهاد چیست?,fa,medium,ezafe + چیست
+challenge_0050,question,چه کسی این نامه را نوشته است؟,che kasi een naam-e raa neveshteh ast?,چه کسی این نامه را نوشته است?,fa,medium,who + perfect
+challenge_0051,question,آیا تا به حال به اصفهان سفر کرده‌اید؟,aayaa taa be haal be Esfahaan safar kardeid?,آیا تا به حال به اصفهان سفر کرده اید?,fa,hard,perfect + ZWNJ
+challenge_0052,question,قیمت این محصول چقدر است؟,ghimat-e in mahsul cheqadr ast?,قیمت این محصول چقدر است?,fa,easy,price question
+challenge_0053,question,چگونه می‌توانم با شما تماس بگیرم؟,chegoone mitavaanam baa shomaa tamaas begiram?,چگونه می توانم با شما تماس بگیرم?,fa,medium,formal how
+challenge_0054,question,مطمئنی که در را قفل کردی؟,motma'ni ke dar-raa ghofl kardi?,مطمئنی که در را قفل کردی?,fa,medium,embedded clause
+challenge_0055,question,کدام یک از این دو را ترجیح می‌دهی؟,kodoom yek az in do raa tarjih midahi?,کدام یک از این دو را ترجیح می دهی?,fa,medium,choice question
+challenge_0056,question,چرا این‌قدر دیر کردی؟,cheraa eenqadr dir kardi?,چرا این قدر دیر کردی?,fa,hard,ZWNJ in این‌قدر
+challenge_0057,question,منظورت را دقیق‌تر توضیح می‌دهی؟,manzurat raa daghigh-tar tozih midahi?,منظورت را دقیق تر توضیح می دهی?,fa,medium,comparative + ZWNJ
+challenge_0058,question,فکر می‌کنی این کار درست است؟,fekr mikoni een kaar dorost ast?,فکر می کنی این کار درست است?,fa,easy,opinion question
+challenge_0059,question,چه ساعتی پرواز شما است؟,che sa'ati parvaz-e shomaa ast?,چه ساعتی پرواز شما است?,fa,medium,time + ezafe
+challenge_0060,question,آن مرد که کنار پنجره ایستاده کیست؟,aan mard ke kenaar-e panjareh istaadeh kist?,آن مرد که کنار پنجره ایستاده کیست?,fa,hard,relative clause + کیست
+challenge_0061,question,می‌دانی کلید را کجا گذاشته‌ام؟,midaani kelid raa kojaa gozaashteh'am?,می دانی کلید را کجا گذاشته ام?,fa,hard,embedded wh + perfect
+challenge_0062,question,برای رسیدن به میدان آزادی از کدام مسیر بروم؟,baraay-e residehn be meydaan-e aazaadi az kodam masir beravam?,برای رسیدن به میدان آزادی از کدام مسیر بروم?,fa,hard,"long wh, place name"
+challenge_0063,question,چطور شد که نظرت عوض شد؟,chetor shod ke nazar-at avaz shod?,چطور شد که نظرت عوض شد?,fa,medium,idiomatic question
+challenge_0064,question,هنوز هم همان‌جا کار می‌کنی؟,hanuz ham hamaanjaa kaar mikoni?,هنوز هم همان جا کار می کنی?,fa,hard,ZWNJ + still
+challenge_0065,exclamation_command,چه روز زیبایی!,che rooz-e zibaayi!,چه روز زیبایی!,fa,easy,exclamative
+challenge_0066,exclamation_command,مواظب باش!,moazeb baash!,مواظب باش!,fa,easy,urgent imperative
+challenge_0067,exclamation_command,عجب داستان جالبی!,ajab daastaan-e jaalebi!,عجب داستان جالبی!,fa,medium,عجب exclamative
+challenge_0068,exclamation_command,لطفاً در را ببندید.,lotfan dar raa bebandid.,لطفا در را ببندید.,fa,easy,polite imperative
+challenge_0069,exclamation_command,بس است دیگر!,bas ast digar!,بس است دیگر!,fa,medium,emphatic
+challenge_0070,exclamation_command,چقدر خوشحالم!,cheghadr khoshhaalam!,چقدر خوشحالم!,fa,easy,emotion exclamative
+challenge_0071,exclamation_command,همین حالا بیا اینجا!,hamin haalaa biyaa eenjaa!,همین حالا بیا اینجا!,fa,medium,urgent command
+challenge_0072,exclamation_command,وای! چه اتفاق بدی افتاد!,vaay! che ettefaagh-e badi oftad!,وای! چه اتفاق بدی افتاد!,fa,medium,interjection + exclamative
+challenge_0073,exclamation_command,آفرین! کارت عالی بود.,aafarin! kaare't aali bood.,آفرین! کارت عالی بود.,fa,easy,praise
+challenge_0074,exclamation_command,خواهش می‌کنم آرام‌تر صحبت کنید.,khaahesh mikonam aaraamtar sohbat konid.,خواهش می کنم آرام تر صحبت کنید.,fa,hard,"double ZWNJ, polite"
+challenge_0075,exclamation_command,نه! این امکان ندارد!,na! een emkaan nadaarad!,نه! این امکان ندارد!,fa,medium,negation exclamative
+challenge_0076,exclamation_command,بایست!,baayest!,بایست!,fa,easy,single-word command
+challenge_0077,exclamation_command,چه هوای دل‌انگیزی است!,che havaa-ye del-angizi ast!,چه هوای دل انگیزی است!,fa,hard,ZWNJ compound adjective
+challenge_0078,exclamation_command,زود باش، دیرمان شد!,"zood baash, dirmaan shod!","زود باش, دیرمان شد!",fa,medium,colloquial urgency
+challenge_0079,exclamation_command,ساکت باشید، جلسه شروع شد.,"saaket baashid, jalese shoru' shod.","ساکت باشید, جلسه شروع شد.",fa,medium,command + statement
+challenge_0080,exclamation_command,باورم نمی‌شود!,baavaram nemishavad!,باورم نمی شود!,fa,medium,disbelief
+challenge_0081,exclamation_command,کمک! کسی اینجا نیست؟,komak! kasi eenjaa nist?,کمک! کسی اینجا نیست?,fa,medium,call + question
+challenge_0082,exclamation_command,خدا را شکر که سالم رسیدی!,khodaa raa shokr ke saalem residee!,خدا را شکر که سالم رسیدی!,fa,medium,religious idiom
+challenge_0083,exclamation_command,هرگز این کار را تکرار نکن!,hargez een kaar raa tekrar nakon!,هرگز این کار را تکرار نکن!,fa,medium,emphatic prohibition
+challenge_0084,exclamation_command,چه بوی خوشی می‌آید!,cheh boo-ye khoshee mi-aayad!,چه بوی خوشی می آید!,fa,hard,ezafe + exclamative
+challenge_0085,long_multiclause,با وجود اینکه هوا بسیار سرد بود و باد شدیدی می‌وزید، مردم برای شرکت در مراسم در میدان اصلی شهر گرد هم آمدند و تا پایان برنامه آنجا ماندند.,"baa vojud-e eenke hava besyaar sard bood va baad-e shadidi mivozid, mardom baraye sherkat dar marasem dar meydaan-e asli-ye shahr gerd ham aamdadand va taa paayaan-e barnameh aanjaa maandand.","با وجود اینکه هوا بسیار سرد بود و باد شدیدی می وزید, مردم برای شرکت در مراسم در میدان اصلی شهر گرد هم آمدند و تا پایان برنامه آنجا ماندند.",fa,hard,concessive + coordination
+challenge_0086,long_multiclause,پژوهشگران دانشگاه تهران در مطالعه‌ای که نتایج آن هفته‌ی گذشته منتشر شد نشان دادند که مصرف منظم میوه و سبزیجات می‌تواند خطر ابتلا به بیماری‌های قلبی را کاهش دهد.,pazhoheshgaraan-e daneshgah-e tehraan dar motaa'le'eh-i ke natayej-e aan hafte-ye gozashteh montasher shod neshan daadand ke masraf-e monazzam-e miveh va sabzijaat mitavanad khatar-e ebte-laa be bimaari-haa-ye ghalb-i raa kaahesh dahad.,پژوهشگران دانشگاه تهران در مطالعه ای که نتایج آن هفته ی گذشته منتشر شد نشان دادند که مصرف منظم میوه و سبزیجات می تواند خطر ابتلا به بیماری های قلبی را کاهش دهد.,fa,hard,relative clause + long dependency
+challenge_0087,long_multiclause,اگر بخواهیم وضعیت اقتصادی کشور را به درستی تحلیل کنیم، باید عوامل متعددی از جمله نرخ تورم، میزان سرمایه‌گذاری خارجی و سیاست‌های پولی را همزمان در نظر بگیریم.,"agar bekhaahim vaziyat-e eqtesaadi-ye keshvar raa be dorosti tahlil konim, baaayad avamel-e motaddedi az jomle-ye nerkh-e toorm, mizaan-e sarmayegozari-ye khaareji va siyasatha-ye pooli raa hamzamaan dar nazar begirim.","اگر بخواهیم وضعیت اقتصادی کشور را به درستی تحلیل کنیم, باید عوامل متعددی از جمله نرخ تورم, میزان سرمایه گذاری خارجی و سیاست های پولی را همزمان در نظر بگیریم.",fa,hard,conditional + enumeration
+challenge_0088,long_multiclause,کتابی که دیروز از کتابخانه امانت گرفتم و شب تا دیروقت مشغول خواندنش بودم، درباره‌ی تاریخ معماری ایران در دوران صفویه است.,"ketaabi ke dirooz az ketaabkhaneh emanat gereftam va shab taa dirovaght mashghool-e khaanadansh boodam, darbāre-ye taarikh-e me'maari-ye iran dar dore-ye safaviyeh ast.","کتابی که دیروز از کتابخانه امانت گرفتم و شب تا دیروقت مشغول خواندنش بودم, درباره ی تاریخ معماری ایران در دوران صفویه است.",fa,hard,long subject NP
+challenge_0089,long_multiclause,در حالی که بسیاری از کارشناسان معتقدند این تصمیم به نفع تولید داخلی است، گروهی دیگر هشدار می‌دهند که ممکن است قیمت‌ها در کوتاه‌مدت افزایش یابد.,"dar haali ke besyaari az karshenasaan mo'taqedand een tasmin be nefa'-ye tolid-e daakhli ast, goroohee digar hoshdaar midahand ke momken ast gheymatha dar kootah-moddat afzaayesh yaabad.","در حالی که بسیاری از کارشناسان معتقدند این تصمیم به نفع تولید داخلی است, گروهی دیگر هشدار می دهند که ممکن است قیمت ها در کوتاه مدت افزایش یابد.",fa,hard,"contrastive, two viewpoints"
+challenge_0090,long_multiclause,معلم پس از آنکه توضیحات کاملی درباره‌ی موضوع درس ارائه داد، از دانش‌آموزان خواست تا نظرات خود را بیان کنند و درباره‌ی آن بحث کنند.,"mo'allem pas az aanke tozihha-ye kaameli darbāre-ye mozoo'-e dars arā'eh daad, az danesh-aamoozan khaast taa nezaraat-e khod raa beyān konand va darbāre-ye aan bahs konand.","معلم پس از آنکه توضیحات کاملی درباره ی موضوع درس ارائه داد, از دانش آموزان خواست تا نظرات خود را بیان کنند و درباره ی آن بحث کنند.",fa,hard,temporal subordination
+challenge_0091,long_multiclause,شرکتی که سال گذشته تأسیس شد و اکنون بیش از دویست کارمند دارد، قصد دارد شعبه‌ی جدیدی در شهر شیراز افتتاح کند.,"sherkati ke saal-e gozashte tasiis shod va aknoon bish az devist kaarmand daarad, ghasd daarad sha'beh-ye jadidi dar shahr-e Shiraz eftetaah konad.","شرکتی که سال گذشته تاسیس شد و اکنون بیش از دویست کارمند دارد, قصد دارد شعبه ی جدیدی در شهر شیراز افتتاح کند.",fa,hard,relative + intention
+challenge_0092,long_multiclause,هرچند تلاش زیادی برای حل این مشکل صورت گرفت، اما نتیجه‌ی نهایی آن‌طور که انتظار می‌رفت رضایت‌بخش نبود.,"har chand talaash-e ziyaadi barāye hal-e een moshkel soorat gereft, ama natije-ye nahayi aan-toor ke entezar miraft rezaayat-bakhsh nabood.","هرچند تلاش زیادی برای حل این مشکل صورت گرفت, اما نتیجه ی نهایی آن طور که انتظار می رفت رضایت بخش نبود.",fa,hard,concessive + negation
+challenge_0093,long_multiclause,مسافرانی که قصد سفر به مناطق شمالی کشور را دارند باید توجه داشته باشند که به دلیل بارش شدید باران برخی جاده‌ها مسدود شده است.,mosaafaraani ke ghasd-e safar be manateq-e shomaali-ye keshvar raa daarand baaayad tavajjoh dashteh baashand ke be dalil-e baaresh-e shadid-e baaran barkhi jaadehaa masdood shodeh ast.,مسافرانی که قصد سفر به مناطق شمالی کشور را دارند باید توجه داشته باشند که به دلیل بارش شدید باران برخی جاده ها مسدود شده است.,fa,hard,"advisory, long"
+challenge_0094,long_multiclause,این پروژه که با همکاری چند دانشگاه معتبر و با حمایت مالی وزارت علوم اجرا می‌شود، قرار است تا پایان سال آینده به نتیجه برسد.,"een prozhe ke baa hamkaari-ye chand daneshgah-e mo'tabar va baa hemayat-e maali-ye vezarat-e 'oloom ejraa mishavad, gharar ast taa paayaan-e saal-e aayandeh be natije beresad.","این پروژه که با همکاری چند دانشگاه معتبر و با حمایت مالی وزارت علوم اجرا می شود, قرار است تا پایان سال آینده به نتیجه برسد.",fa,hard,passive + deadline
+challenge_0095,long_multiclause,وقتی به خانه رسیدم متوجه شدم که کلید را در محل کار جا گذاشته‌ام و مجبور شدم تا رسیدن همسرم بیرون منتظر بمانم.,vaghti be khaane resideham motevajjeh shodam ke kelid raa dar mahall-e kaar jaa gozaashte'am va majboor shodam taa reside-ye hamsaram biroon montazer bamaanam.,وقتی به خانه رسیدم متوجه شدم که کلید را در محل کار جا گذاشته ام و مجبور شدم تا رسیدن همسرم بیرون منتظر بمانم.,fa,hard,narrative chain
+challenge_0096,long_multiclause,برای اینکه بتوانیم کیفیت آموزش را ارتقا دهیم، لازم است هم به تربیت معلمان توجه کنیم و هم امکانات مدارس را بهبود بخشیم.,"barāye eenke betavaanim keyfiat-e aamozeš raa erteqaa dahim, laazem ast ham be tarbiyat-e mo'allemaan tavajjoh konim va ham emkaanaat-e madreseh raa behbood bakhshim.","برای اینکه بتوانیم کیفیت آموزش را ارتقا دهیم, لازم است هم به تربیت معلمان توجه کنیم و هم امکانات مدارس را بهبود بخشیم.",fa,hard,purpose + correlative
+challenge_0097,long_multiclause,گزارشی که امروز منتشر شد نشان می‌دهد که میزان مصرف انرژی در بخش خانگی نسبت به سال گذشته حدود دوازده درصد افزایش یافته است.,gozaareshi ke emrooz montasher shod neshaan midahad ke mizaan-e masraf-e energia dar bakhsh-e khaanegee nesbat be saal-e gozashte hodud-e davazdah darsad afzaayesh yaafteh ast.,گزارشی که امروز منتشر شد نشان می دهد که میزان مصرف انرژی در بخش خانگی نسبت به سال گذشته حدود دوازده درصد افزایش یافته است.,fa,hard,statistic in long clause
+challenge_0098,long_multiclause,او که سال‌ها در خارج از کشور زندگی کرده بود، پس از بازگشت تصمیم گرفت تجربیات خود را در اختیار جوانان قرار دهد.,"oo ke saalhaa dar khaarej az keshvar zendegi karde bood, pas az baazgasht tasmim gereft tajrobaataash raa dar ekhtiyaar-e javaanaan gharar dahad.","او که سال ها در خارج از کشور زندگی کرده بود, پس از بازگشت تصمیم گرفت تجربیات خود را در اختیار جوانان قرار دهد.",fa,hard,biographical
+challenge_0099,long_multiclause,با توجه به اینکه تعداد متقاضیان بسیار بیشتر از ظرفیت موجود است، سازمان مربوطه اعلام کرد که ثبت‌نام در چند مرحله انجام خواهد شد.,"baa tavajjoh be eenke tedad-e motaghaziyān besyaar bishtar az zarfiat-e mojood ast, saazmaan-e marboota e'laam kard ke sabtnam dar chand marhale anjām khaahad shod.","با توجه به اینکه تعداد متقاضیان بسیار بیشتر از ظرفیت موجود است, سازمان مربوطه اعلام کرد که ثبت نام در چند مرحله انجام خواهد شد.",fa,hard,causal + future
+challenge_0100,long_multiclause,درختانی که در این پارک کاشته شده‌اند بیش از پنجاه سال قدمت دارند و بسیاری از آن‌ها در فهرست میراث طبیعی شهر ثبت شده‌اند.,deraxtaani ke dar een paarak kaashte shode-and bish az panjaah saal qadamat daarand va besyaari az aan-haa dar fehrest-e miraas-e tabi'i-ye shahr sabt shode-and,درختانی که در این پارک کاشته شده اند بیش از پنجاه سال قدمت دارند و بسیاری از آن ها در فهرست میراث طبیعی شهر ثبت شده اند.,fa,hard,relative + perfect passive
+challenge_0101,long_multiclause,اگرچه فناوری‌های نوین زندگی را آسان‌تر کرده‌اند، اما استفاده‌ی بیش از حد از آن‌ها می‌تواند بر سلامت جسمی و روانی افراد تأثیر منفی بگذارد.,"agarche fenavari-haa-ye novin zendegi raa aasaan-tar karde-and, amma estefaade-ye bish az hadd az aan-haa mitavanad bar salaamat-e jesmi va ravaani-ye afraad ta'sir-e manfi bogzaarad","اگرچه فناوری های نوین زندگی را آسان تر کرده اند, اما استفاده ی بیش از حد از آن ها می تواند بر سلامت جسمی و روانی افراد تاثیر منفی بگذارد.",fa,hard,concessive + hamza
+challenge_0102,long_multiclause,مدیر مدرسه در جلسه‌ای که با حضور اولیای دانش‌آموزان برگزار شد، درباره‌ی برنامه‌های آموزشی سال جدید توضیح داد و به پرسش‌های آنان پاسخ گفت.,"modir-e madreseh dar jalase-i ke baa hozur-e auliraaye daanesh-aamoozan bargozar shod, darbari-ye barnaame-haa-ye aamoozeshi-ye saal-e jadid tozih daad va be porsesh-haa-ye aanan paasokh goft","مدیر مدرسه در جلسه ای که با حضور اولیای دانش آموزان برگزار شد, درباره ی برنامه های آموزشی سال جدید توضیح داد و به پرسش های آنان پاسخ گفت.",fa,hard,multi ezafe chain
+challenge_0103,long_multiclause,کسانی که در این آزمون پذیرفته می‌شوند باید مدارک خود را حداکثر تا دو هفته پس از اعلام نتایج به دفتر مرکزی تحویل دهند.,kasaani ke dar een aazmoon pazirofte mishavand baayad madaarek-e khod raa hadakthar taa do hafte pas az e'laam-e natayej be daftar-e markazi tahvil dahand,کسانی که در این آزمون پذیرفته می شوند باید مدارک خود را حداکثر تا دو هفته پس از اعلام نتایج به دفتر مرکزی تحویل دهند.,fa,hard,conditional deadline
+challenge_0104,long_multiclause,در سال‌های اخیر توجه به محیط زیست افزایش یافته و بسیاری از شهرها برنامه‌هایی برای کاهش آلودگی هوا و گسترش حمل و نقل عمومی اجرا کرده‌اند.,dar saal-haa-ye akhir tavajjoh be mohit-e zist afzaayesh yaafteh va besyaari az shahr-haa barnaameh-haa-i baraaye kahesh-e aaloodegi-ye havaa va gostarash-e haml o naghl-e omumi ejraa karde-and,در سال های اخیر توجه به محیط زیست افزایش یافته و بسیاری از شهرها برنامه هایی برای کاهش آلودگی هوا و گسترش حمل و نقل عمومی اجرا کرده اند.,fa,hard,trend + enumeration
+challenge_0105,long_multiclause,نویسنده در این رمان کوشیده است تصویری واقعی از زندگی مردم عادی ارائه دهد و به همین دلیل اثر او مورد توجه منتقدان قرار گرفته است.,nevisande dar een romana kooshide ast tasviri vaghe'i az zendegi-ye mardom-e aadi erteqaa dahad va be hamin dalil asar-e oo morde tavajjoh-e montaghedaan gharar gerefte ast,نویسنده در این رمان کوشیده است تصویری واقعی از زندگی مردم عادی ارائه دهد و به همین دلیل اثر او مورد توجه منتقدان قرار گرفته است.,fa,hard,literary criticism
+challenge_0106,long_multiclause,هنگامی که زلزله رخ داد، بسیاری از ساکنان ساختمان خواب بودند و تنها چند ثانیه فرصت داشتند تا خود را به فضای باز برسانند.,"hangami ke zelzeleh rokh daad, besyaari az saakanaan-e sakhtemaan khaab boodand va tanhaa chand saanie forsat daashtand taa khod raa be fazaa-ye baaz berasaanand","هنگامی که زلزله رخ داد, بسیاری از ساکنان ساختمان خواب بودند و تنها چند ثانیه فرصت داشتند تا خود را به فضای باز برسانند.",fa,hard,emergency narrative
+challenge_0107,long_multiclause,این دستگاه که برای نخستین بار در کشور تولید شده است می‌تواند مصرف آب در بخش کشاورزی را تا سی درصد کاهش دهد.,een dastaagah ke baraaye nokhostin baar dar keshvar toleed shode ast mitavanad masraf-e aab dar bakhshe keshavarzi raa taa si darsad kaahesh dahad,این دستگاه که برای نخستین بار در کشور تولید شده است می تواند مصرف آب در بخش کشاورزی را تا سی درصد کاهش دهد.,fa,hard,technical claim
+challenge_0108,long_multiclause,با آنکه بارها درباره‌ی این موضوع گفت‌وگو کرده بودیم، باز هم نتوانستیم به توافقی که مورد قبول همه باشد دست پیدا کنیم.,"baa aanke baar-haa darbari-ye een mowzu' goftogo karde boodim, baaz ham natavaanestim be tavafoqi ke mored-e ghabool-e hame baashad dast payda konim","با آنکه بارها درباره ی این موضوع گفت وگو کرده بودیم, باز هم نتوانستیم به توافقی که مورد قبول همه باشد دست پیدا کنیم.",fa,hard,ZWNJ + negation
+challenge_0109,long_multiclause,سازمان جهانی بهداشت اعلام کرد که برای پیشگیری از شیوع بیماری‌های واگیردار رعایت بهداشت فردی و واکسیناسیون به موقع اهمیت بسیار زیادی دارد.,saazmaan-e jahani-ye behdasht e'laam kard ke baraaye pishgiri az shiou'-e bimari-haa-ye vagir-daar raayat-e behdasht-e fardi va vaaksinaasion be moghe' ahmiyat-e besyaari daarad,سازمان جهانی بهداشت اعلام کرد که برای پیشگیری از شیوع بیماری های واگیردار رعایت بهداشت فردی و واکسیناسیون به موقع اهمیت بسیار زیادی دارد.,fa,hard,health authority
+challenge_0110,long_multiclause,در طول سال‌هایی که در آن شهر زندگی می‌کردم، دوستان بسیاری پیدا کردم که هنوز هم پس از گذشت سال‌ها با آن‌ها در ارتباط هستم.,"dar tool-e saal-haa-i ke dar aan shahr zendegi mikardam, doostaan-e besyaari peyda kardam ke hanooz ham pas az gozasht-e saal-haa baa aan-haa dar ertebat hastam","در طول سال هایی که در آن شهر زندگی می کردم, دوستان بسیاری پیدا کردم که هنوز هم پس از گذشت سال ها با آن ها در ارتباط هستم.",fa,hard,long temporal
+challenge_0111,long_multiclause,کارشناسان معتقدند که بدون اصلاح ساختار مدیریتی و افزایش شفافیت، هیچ برنامه‌ی اصلاحی نمی‌تواند به نتیجه‌ی مطلوب برسد.,"kaarshenasaan mo'taqedand ke bedoon-e eslaah-e saakhtaar-e modiriati va afzaayesh-e shafafiyat, hich barnaame-ye eslaahi nemitavanad be natije-ye matloob beresad","کارشناسان معتقدند که بدون اصلاح ساختار مدیریتی و افزایش شفافیت, هیچ برنامه ی اصلاحی نمی تواند به نتیجه ی مطلوب برسد.",fa,hard,conditional negative
+challenge_0112,long_multiclause,پس از بررسی‌های فراوان و مشورت با متخصصان مختلف، سرانجام تصمیم گرفتیم که طرح اولیه را کنار بگذاریم و از ابتدا شروع کنیم.,"pas az barrasi-haa-ye faraavaan va mashverat baa motekhassesaan-e mokhtalef, saranghaam tasmim gereftim ke tarh-e ebtedaa raa kenaar bogzaarim va az ebtedaa shoru' konim","پس از بررسی های فراوان و مشورت با متخصصان مختلف, سرانجام تصمیم گرفتیم که طرح اولیه را کنار بگذاریم و از ابتدا شروع کنیم.",fa,hard,decision narrative
+challenge_0113,long_multiclause,موزه‌ی ملی که در مرکز شهر واقع شده است، مجموعه‌ای ارزشمند از آثار باستانی را در خود جای داده و همه‌روزه پذیرای بازدیدکنندگان است.,"muzee-ye melli ke dar markaz-e shahr vaghe' shode ast, majmu'e-i arzeshmand az aasaare baastaani raa dar khod jaay dada va hame-ruze pazir-yaa-ye baazdidkonandegan ast","موزه ی ملی که در مرکز شهر واقع شده است, مجموعه ای ارزشمند از آثار باستانی را در خود جای داده و همه روزه پذیرای بازدیدکنندگان است.",fa,hard,"cultural, ZWNJ"
+challenge_0114,long_multiclause,اگر امروز برای آینده برنامه‌ریزی نکنیم، فردا با مشکلاتی روبه‌رو خواهیم شد که حل کردن آن‌ها بسیار دشوارتر و پرهزینه‌تر خواهد بود.,"agar emrooz baraaye aayande barnaamerizi nakonim, fardaa baa moshkelati roobero khahim shod ke hal kardan-e aan-haa besyaar doshvartar va porhazineh-tar khahad bood","اگر امروز برای آینده برنامه ریزی نکنیم, فردا با مشکلاتی روبه رو خواهیم شد که حل کردن آن ها بسیار دشوارتر و پرهزینه تر خواهد بود.",fa,hard,conditional future
+challenge_0115,short_ambiguous,شیر,shir,شیر,fa,hard,homograph: lion / milk / tap
+challenge_0116,short_ambiguous,سیر,sir,سیر,fa,hard,homograph: garlic / satiated / travel
+challenge_0117,short_ambiguous,کرم,keram,کرم,fa,hard,homograph: worm / cream / generosity
+challenge_0118,short_ambiguous,مرد,mard,مرد,fa,hard,homograph: man / died
+challenge_0119,short_ambiguous,برد,bard,برد,fa,hard,homograph: won / carried
+challenge_0120,short_ambiguous,گل,gol,گل,fa,hard,homograph: flower / mud / goal
+challenge_0121,short_ambiguous,کشت,kesht,کشت,fa,hard,homograph: killed / cultivation
+challenge_0122,short_ambiguous,روان,ravaan,روان,fa,hard,homograph: psyche / flowing
+challenge_0123,short_ambiguous,چنگ,chang,چنگ,fa,medium,harp / claw
+challenge_0124,short_ambiguous,بار,baar,بار,fa,hard,load / time(s) / bar
+challenge_0125,short_ambiguous,خوش آمدی,khosh aamaadi,خوش آمدی,fa,easy,short greeting
+challenge_0126,short_ambiguous,نه,neh,نه,fa,medium,no / nine -- pure short-vowel ambiguity
+challenge_0127,short_ambiguous,سر,sar,سر,fa,hard,head / secret / end
+challenge_0128,short_ambiguous,پر,por,پر,fa,hard,feather / full
+challenge_0129,short_ambiguous,کار,kaar,کار,fa,easy,work
+challenge_0130,short_ambiguous,ملک,molk,ملک,fa,hard,property / king / angel (short vowels)
+challenge_0131,short_ambiguous,علم,elm,علم,fa,hard,knowledge / flag (short vowels)
+challenge_0132,short_ambiguous,دم,dam,دم,fa,hard,tail / breath / moment
+challenge_0133,short_ambiguous,رشت,rasht,رشت,fa,medium,"city name, short"
+challenge_0134,short_ambiguous,قم,qom,قم,fa,medium,"city name, single syllable"
+challenge_0135,ezafe,کتابِ من روی میز است.,kitaab-e man rooye miz ast.,کتاب من روی میز است.,fa,medium,explicit ezafe diacritic
+challenge_0136,ezafe,خانه‌ی پدربزرگ در روستا قرار دارد.,khaane-ye pedarbozorg dar roostaa gharar daarad.,خانه ی پدربزرگ در روستا قرار دارد.,fa,medium,ye-ezafe after vowel
+challenge_0137,ezafe,مدیر شرکت بزرگ صنعتی امروز آمد.,modir-e sherkat-e bozorg-e san'ati emrooz aamad.,مدیر شرکت بزرگ صنعتی امروز آمد.,fa,hard,"ezafe chain, unmarked"
+challenge_0138,ezafe,دانشگاه علوم پزشکی تهران رتبه‌ی نخست را کسب کرد.,daaneshgaah-e 'oloom-e pezeshki-ye tehraan rotbeh-ye nokhost raa kasb kard.,دانشگاه علوم پزشکی تهران رتبه ی نخست را کسب کرد.,fa,hard,long ezafe chain
+challenge_0139,ezafe,رنگ آبی آسمان بسیار زیباست.,rang-e aabi-ye aasemaan besyaar zibaast.,رنگ آبی آسمان بسیار زیباست.,fa,medium,noun-adj ezafe
+challenge_0140,ezafe,درِ اتاق باز بود.,dar-e otaagh baaz bood,در اتاق باز بود.,fa,hard,ezafe on monosyllable
+challenge_0141,ezafe,وزارت امور خارجه بیانیه‌ای صادر کرد.,vazaarat-e omoor-e khaarej-e bayaaniye'i saaeder kard,وزارت امور خارجه بیانیه ای صادر کرد.,fa,hard,institutional ezafe chain
+challenge_0142,ezafe,برگ‌های درختان پاییزی زرد شده‌اند.,barg-haa-ye deraakhtaan-e paaeizi zard shode'and,برگ های درختان پاییزی زرد شده اند.,fa,medium,plural + ezafe
+challenge_0143,ezafe,سازمان حفاظت محیط زیست گزارش داد.,saazmaan-e hefazat-e mohit-e zist gozaaresh daad,سازمان حفاظت محیط زیست گزارش داد.,fa,hard,four-word ezafe chain
+challenge_0144,ezafe,پسرِ همسایه دانشجوی پزشکی است.,pesar-e hamsaayeh daaneshjoo-ye pezeshki ast,پسر همسایه دانشجوی پزشکی است.,fa,medium,possessive ezafe
+challenge_0145,ezafe,مرکز آموزش عالی فنی و حرفه‌ای افتتاح شد.,markaz-e aamoozesh-e aali-e fanni va herfe'i eftehtaah shod,مرکز آموزش عالی فنی و حرفه ای افتتاح شد.,fa,hard,coordination inside ezafe
+challenge_0146,ezafe,صدای زنگ در بلند شد.,sedaa-ye zang-e dar boland shod,صدای زنگ در بلند شد.,fa,hard,ambiguous ezafe scope
+challenge_0147,ezafe,کیفیت هوای شهرهای بزرگ نگران‌کننده است.,keifyat-e havaa-ye shahrhaa-ye bozorg negharaan-konnandeh ast,کیفیت هوای شهرهای بزرگ نگران کننده است.,fa,hard,nested ezafe
+challenge_0148,ezafe,نتیجه‌ی نهایی مسابقه اعلام شد.,natije-ye nahayi-ye mosaabeqe e'laam shod,نتیجه ی نهایی مسابقه اعلام شد.,fa,medium,ye-ezafe
+challenge_0149,ezafe,رئیس هیئت مدیره‌ی شرکت سخنرانی کرد.,ra'is-e hey'at-e modireh-ye sherkat sokhanraani kard,رئیس هیئت مدیره ی شرکت سخنرانی کرد.,fa,hard,hamza + ezafe
+challenge_0150,ezafe,آب دریای خزر شور است.,aab-e darya-ye khazar shoor ast,آب دریای خزر شور است.,fa,medium,geographic ezafe
+challenge_0151,ezafe,طعم شیرین عسل طبیعی بی‌نظیر است.,ta'am-e shirin-e asal-e tabii' bee-nazir ast,طعم شیرین عسل طبیعی بی نظیر است.,fa,hard,ezafe chain + ZWNJ
+challenge_0152,ezafe,مسئولِ بخشِ فروش پاسخ داد.,mas'ool-e bakhsh-e foroosh paasokh daad,مسئول بخش فروش پاسخ داد.,fa,hard,double explicit ezafe
+challenge_0153,ezafe,خیابان ولیعصر طولانی‌ترین خیابان خاورمیانه است.,khiaabaan-e valiasr toolaani-tarin-e khiaabaan-e khaavarmiyaaneh ast,خیابان ولیعصر طولانی ترین خیابان خاورمیانه است.,fa,hard,proper name + superlative
+challenge_0154,ezafe,کلاس زبان انگلیسی فردا برگزار می‌شود.,kelaas-e zabaane englisi fardaa bar-gozaar mishavad,کلاس زبان انگلیسی فردا برگزار می شود.,fa,medium,ezafe + loanword
+challenge_0155,halfspace,او می‌رود و باز می‌گردد.,oo miravad va baaz migardad,او می رود و باز می گردد.,fa,hard,verbal prefix ZWNJ x2
+challenge_0156,halfspace,این کتاب‌ها بسیار ارزشمند هستند.,een ketaab-haa besyaar arzeshmand hastand,این کتاب ها بسیار ارزشمند هستند.,fa,hard,plural ZWNJ
+challenge_0157,halfspace,دانش‌آموزان در کلاس نشسته‌اند.,daanesh-aamoozaan dar kelaas neshast'and,دانش آموزان در کلاس نشسته اند.,fa,hard,compound noun + perfect ZWNJ
+challenge_0158,halfspace,نمی‌توانم این کار را انجام دهم.,nemi-tavaanam een kaar ra anjaam daham,نمی توانم این کار را انجام دهم.,fa,hard,negative prefix ZWNJ
+challenge_0159,halfspace,بی‌نظیر و کم‌نظیر دو واژه‌ی متفاوت‌اند.,bee-nazir va kam-nazir do vaazeh-ye motaafavet'and,بی نظیر و کم نظیر دو واژه ی متفاوت اند.,fa,hard,four ZWNJ
+challenge_0160,halfspace,هم‌کاران ما در بخش‌های مختلف مشغول‌اند.,ham-kaar-aan-e maa dar baksh-haa-ye mokhtalef mashghool-and,هم کاران ما در بخش های مختلف مشغول اند.,fa,hard,prefix + plural ZWNJ
+challenge_0161,halfspace,روزنامه‌نگاران در نشست خبری حاضر شدند.,rooznaameh-negaaraan dar neshast-e khabari haazer shodand,روزنامه نگاران در نشست خبری حاضر شدند.,fa,medium,compound profession
+challenge_0162,halfspace,پژوهش‌گران یافته‌های خود را منتشر کردند.,pazhuhesh-garaan yaaftehaa-ye khod raa montasher kardand,پژوهش گران یافته های خود را منتشر کردند.,fa,hard,agent + plural ZWNJ
+challenge_0163,halfspace,آن‌ها به خانه‌ی خود بازگشتند.,aanhaa be khaaneh-ye khod baazgashtand,آن ها به خانه ی خود بازگشتند.,fa,medium,pronoun ZWNJ
+challenge_0164,halfspace,سیب‌زمینی و گوجه‌فرنگی خریدم.,sib-zamini va gojeh farangi kharidam,سیب زمینی و گوجه فرنگی خریدم.,fa,hard,compound food nouns
+challenge_0165,halfspace,کتابها بسیار ارزشمند هستند.,ketaabhhaa besyaar arzeshmand hastand,کتابها بسیار ارزشمند هستند.,fa,medium,same word WITHOUT ZWNJ -- variant control
+challenge_0166,halfspace,میرود و بازمیگردد.,miravad va baaz migardad,میرود و بازمیگردد.,fa,medium,joined spelling -- variant control
+challenge_0167,halfspace,می رود و باز می گردد.,mi ravad va baaz mi gardad,می رود و باز می گردد.,fa,medium,spaced spelling -- variant control
+challenge_0168,halfspace,تصمیم‌گیری در این باره دشوار است.,tasmimgiri dar een baareh doshvaar ast,تصمیم گیری در این باره دشوار است.,fa,hard,verbal noun compound
+challenge_0169,halfspace,خوش‌بختانه همه چیز به خوبی پیش رفت.,khoshbakhtaane hame chiz be khoobi pish raft,خوش بختانه همه چیز به خوبی پیش رفت.,fa,medium,adverb ZWNJ
+challenge_0170,halfspace,این دستگاه قابل‌اعتماد و کم‌مصرف است.,een dastgaah qaabel-e etemaad va kam-masraf ast,این دستگاه قابل اعتماد و کم مصرف است.,fa,hard,adjectival compounds
+challenge_0171,halfspace,برنامه‌نویسان نرم‌افزار جدیدی ساختند.,barnamehnevisaan-e narm afzaar-e jadidi sakhteand,برنامه نویسان نرم افزار جدیدی ساختند.,fa,hard,tech compounds
+challenge_0172,halfspace,چند‌رسانه‌ای و چند‌منظوره است.,chand-resaane-i va chand-manzureh ast,چند رسانه ای و چند منظوره است.,fa,hard,triple ZWNJ
+challenge_0173,halfspace,وی گفت‌وگو با خبرنگاران را پذیرفت.,vii goftugu baa khabargaraan raa paziroft,وی گفت وگو با خبرنگاران را پذیرفت.,fa,hard,گفت‌وگو classic ZWNJ
+challenge_0174,halfspace,دل‌نشین‌ترین آهنگ را شنیدیم.,delneshin-tarin aahang raa shenidim,دل نشین ترین آهنگ را شنیدیم.,fa,hard,compound + superlative ZWNJ
+challenge_0175,numbers,قیمت این کتاب ۱۲۵۰۰۰ تومان است.,gheymat-e een ketaab 125000 tomaan ast,قیمت این کتاب 125000 تومان است.,fa,medium,"Persian digits, large number"
+challenge_0176,numbers,او ۳٫۵ کیلوگرم سیب خرید.,uu 3.5 kilogram-e sib kharid,او 3.5 کیلوگرم سیب خرید.,fa,hard,Persian decimal separator ٫
+challenge_0177,numbers,جمعیت این شهر حدود 2500000 نفر است.,jam'iyat-e een shahr hodood-e 2500000 nafar ast,جمعیت این شهر حدود 2500000 نفر است.,fa,medium,"Latin digits, millions"
+challenge_0178,numbers,دمای هوا به منفی ۱۵ درجه رسید.,damaay-e havaa be manfi 15 daraje resid,دمای هوا به منفی 15 درجه رسید.,fa,medium,negative number
+challenge_0179,numbers,شماره تماس من ۰۹۱۲۳۴۵۶۷۸۹ است.,shomaare tamaas-e man 09123456789 ast,شماره تماس من 09123456789 است.,fa,hard,phone number digit string
+challenge_0180,numbers,او در آزمون نمره‌ی ۱۹٫۷۵ گرفت.,oo dar aazmoon-e nomre-ye 19.75 gereft,او در آزمون نمره ی 19.75 گرفت.,fa,hard,decimal grade
+challenge_0181,numbers,٤٥٦ نفر در این نظرسنجی شرکت کردند.,456 nafar dar een nezarsanji sherkat kardand,456 نفر در این نظرسنجی شرکت کردند.,fa,hard,Arabic-Indic digits
+challenge_0182,numbers,این ساختمان ۲۳ طبقه دارد.,een saakhtemaan 23 tabaghe daarad,این ساختمان 23 طبقه دارد.,fa,easy,small number
+challenge_0183,numbers,مسافت تهران تا مشهد ۹۰۰ کیلومتر است.,masaafat-e tehraan taa mashhad 900 kilometr ast,مسافت تهران تا مشهد 900 کیلومتر است.,fa,medium,distance
+challenge_0184,numbers,عدد پی تقریباً برابر ۳٫۱۴۱۵۹ است.,adad-e pi taqriban barabar-e 3.14159 ast,عدد پی تقریبا برابر 3.14159 است.,fa,hard,long decimal
+challenge_0185,numbers,یک سوم دانش‌آموزان غایب بودند.,yek soom-e daanesh-amoozan ghaayeb boodand,یک سوم دانش آموزان غایب بودند.,fa,medium,fraction in words
+challenge_0186,numbers,او رتبه‌ی ۱۲۳ را در کنکور کسب کرد.,oo rotbe-ye 123 raa dar konkour kasb kard,او رتبه ی 123 را در کنکور کسب کرد.,fa,medium,ordinal-ish rank
+challenge_0187,numbers,وزن بسته ۰٫۷۵ کیلوگرم است.,vazn-e baste 0.75 kilogram ast,وزن بسته 0.75 کیلوگرم است.,fa,hard,decimal below one
+challenge_0188,numbers,در سال ۱۴۰۲ این قانون تصویب شد.,dar saal 1402 een ghanoon tasvib shod,در سال 1402 این قانون تصویب شد.,fa,medium,Jalali year
+challenge_0189,numbers,تعداد شرکت‌کنندگان از ۱۰۰۰۰ نفر گذشت.,tedaad-e sherkat-konandegaan az 10000 nafar gozashht,تعداد شرکت کنندگان از 10000 نفر گذشت.,fa,medium,ten thousand
+challenge_0190,numbers,پلاک خودروی او ۴۵ ب ۲۷۸ ایران ۱۱ است.,pelaak-e khodro-ye oo 45 b 278 iran 11 ast,پلاک خودروی او 45 ب 278 ایران 11 است.,fa,hard,license plate mixed
+challenge_0191,numbers,او ۲ برادر و ۳ خواهر دارد.,oo 2 baraadar va 3 khaahar daarad,او 2 برادر و 3 خواهر دارد.,fa,easy,small counts
+challenge_0192,numbers,کد پستی این آدرس 1934567890 است.,kod-e posti-e een adres 1934567890 ast,کد پستی این آدرس 1934567890 است.,fa,hard,10-digit Latin string
+challenge_0193,numbers,نیمی از ۸۰ می‌شود ۴۰.,niymi az 80 mishavad 40,نیمی از 80 می شود 40.,fa,medium,arithmetic statement
+challenge_0194,numbers,این عدد بین ۱۰۰ و ۲۰۰ قرار دارد.,een adad beyn-e 100 va 200 gharar daarad,این عدد بین 100 و 200 قرار دارد.,fa,easy,range
+challenge_0195,dates_times,جلسه ساعت ۱۴:۳۰ آغاز می‌شود.,jalse saat-e 14:30 aaghaaz mishavad,جلسه ساعت 14:30 آغاز می شود.,fa,hard,24h time with colon
+challenge_0196,dates_times,امروز ۱۵ فروردین ۱۴۰۳ است.,emrooz 15 farvardin 1403 ast,امروز 15 فروردین 1403 است.,fa,medium,Jalali date
+challenge_0197,dates_times,قرار ما برای ۲۵ دسامبر ۲۰۲۴ است.,gharâr-e maa barâye 25 desâmber 2024 ast,قرار ما برای 25 دسامبر 2024 است.,fa,medium,Gregorian date
+challenge_0198,dates_times,پرواز ساعت ۶:۴۵ صبح از تهران حرکت می‌کند.,parvaaz saat-e 6:45 sobh az tehraan harekat mikonad,پرواز ساعت 6:45 صبح از تهران حرکت می کند.,fa,hard,time + am
+challenge_0199,dates_times,او در تاریخ ۱۳۷۰/۰۵/۱۲ متولد شد.,oo dar taarikh 1370/05/12 motavallad shod.,او در تاریخ 1370/05/12 متولد شد.,fa,hard,slash-separated date
+challenge_0200,dates_times,مهلت ثبت‌نام تا ۳۱ شهریور تمدید شد.,mohlat-e sabt-naam taa 31 shahrivar tamdid shod.,مهلت ثبت نام تا 31 شهریور تمدید شد.,fa,medium,deadline + month
+challenge_0201,dates_times,ساعت هشت و نیم شب به خانه رسیدم.,saa'at-e hasht o nim shab be khaane residam.,ساعت هشت و نیم شب به خانه رسیدم.,fa,medium,time in words
+challenge_0202,dates_times,نمایشگاه از ۵ تا ۱۲ آبان برگزار می‌شود.,namaayeshgaah az 5 taa 12 aabaan bargozaar mishavad.,نمایشگاه از 5 تا 12 آبان برگزار می شود.,fa,medium,date range
+challenge_0203,dates_times,ساعت ۲۳:۵۹ دقیقه بود.,saa'at-e 23:59 daqiqeh bud.,ساعت 23:59 دقیقه بود.,fa,hard,near-midnight
+challenge_0204,dates_times,در قرن بیست و یکم فناوری پیشرفت زیادی کرد.,dar qarn-e bist o yekom fanavari pishraft-e ziyaadi kard.,در قرن بیست و یکم فناوری پیشرفت زیادی کرد.,fa,medium,century in words
+challenge_0205,dates_times,روز دوشنبه ۷ اسفند تعطیل رسمی است.,rooz-e doshanbeh 7 esfand ta'til-e rasmi ast.,روز دوشنبه 7 اسفند تعطیل رسمی است.,fa,medium,weekday + date
+challenge_0206,dates_times,ربع ساعت دیگر می‌رسم.,rob'-e saa'at digar miresam.,ربع ساعت دیگر می رسم.,fa,medium,quarter hour idiom
+challenge_0207,dates_times,از ساعت ۹ صبح تا ۵ بعدازظهر کار می‌کنم.,az saa'at-e 9 sobh taa 5 ba'd az zohr kaar mikonam.,از ساعت 9 صبح تا 5 بعدازظهر کار می کنم.,fa,hard,working hours span
+challenge_0208,dates_times,سال ۲۰۲۴ میلادی برابر با ۱۴۰۳ شمسی است.,saal-e 2024 milaadi barabar baa 1403 shamsi ast.,سال 2024 میلادی برابر با 1403 شمسی است.,fa,hard,dual calendar
+challenge_0209,dates_times,تولدش سوم مرداد است.,tavallodash sevom mordaad ast.,تولدش سوم مرداد است.,fa,easy,ordinal day
+challenge_0210,dates_times,ساعت دوازده و ده دقیقه‌ی ظهر.,saa'at-e davaazdah o dah daqiqeh-ye zohr.,ساعت دوازده و ده دقیقه ی ظهر.,fa,medium,noon time in words
+challenge_0211,dates_times,مراسم رأس ساعت ۱۸ آغاز خواهد شد.,maraasem raas-e saa'at-e 18 aaghaaz khaahad shod.,مراسم راس ساعت 18 آغاز خواهد شد.,fa,hard,formal time
+challenge_0212,dates_times,دهه‌ی نود میلادی دوران مهمی بود.,dahe-ye navad-e milaadi doran-e mohemi bud.,دهه ی نود میلادی دوران مهمی بود.,fa,medium,decade
+challenge_0213,dates_times,سه شنبه هفته‌ی آینده ملاقات داریم.,seh shanbeh-ye hafte-ye aayande molaghaat daarim.,سه شنبه هفته ی آینده ملاقات داریم.,fa,medium,relative weekday
+challenge_0214,dates_times,نیم ساعت پیش تماس گرفت.,nim saa'at pish tamaas gereft.,نیم ساعت پیش تماس گرفت.,fa,easy,relative past time
+challenge_0215,currency_units,نرخ تورم به ۴۰٪ رسید.,narkh-e to'rem be 40% resid.,نرخ تورم به 40% رسید.,fa,hard,Arabic percent sign ٪
+challenge_0216,currency_units,قیمت دلار ۵۸۰۰۰ تومان اعلام شد.,ghimat-e dollar 58000 toomaan e'laam shod.,قیمت دلار 58000 تومان اعلام شد.,fa,medium,currency toman
+challenge_0217,currency_units,این محصول ۲۵% تخفیف دارد.,in mahsul 25% takhfif daarad.,این محصول 25% تخفیف دارد.,fa,hard,Latin percent sign
+challenge_0218,currency_units,وزن بار ۱۲ تن است.,vazn-e baar 12 ton ast.,وزن بار 12 تن است.,fa,easy,unit ton
+challenge_0219,currency_units,سرعت خودرو ۱۲۰ کیلومتر بر ساعت بود.,sorat-e khodro 120 kilometer bar saa'at bud.,سرعت خودرو 120 کیلومتر بر ساعت بود.,fa,medium,compound unit
+challenge_0220,currency_units,او ۵۰۰ ریال پرداخت کرد.,oo 500 riyal pardakht kard.,او 500 ریال پرداخت کرد.,fa,easy,rial
+challenge_0221,currency_units,مساحت این زمین ۲۵۰ متر مربع است.,masaahat-e een zamin 250 metr morabba' ast.,مساحت این زمین 250 متر مربع است.,fa,medium,square meter
+challenge_0222,currency_units,حجم مخزن ۱۵ لیتر است.,hajm-e makhzan 15 litr ast.,حجم مخزن 15 لیتر است.,fa,easy,liter
+challenge_0223,currency_units,رشد اقتصادی ۳٫۲ درصد بود.,roshd-e eqtesaadi 3.2 darsad bood.,رشد اقتصادی 3.2 درصد بود.,fa,hard,decimal percent in words
+challenge_0224,currency_units,قیمت طلا هر گرم ۳۲۰۰۰۰۰ ریال شد.,ghimat-e talaa har gram 3200000 riyal shod.,قیمت طلا هر گرم 3200000 ریال شد.,fa,hard,large currency
+challenge_0225,currency_units,این بسته ۲۵۰ گرم است.,een baste 250 gram ast.,این بسته 250 گرم است.,fa,easy,gram
+challenge_0226,currency_units,ارتفاع کوه دماوند ۵۶۷۱ متر است.,ertefaa-ye kuh-e damavand 5671 metr ast.,ارتفاع کوه دماوند 5671 متر است.,fa,medium,elevation + proper noun
+challenge_0227,currency_units,مبلغ قرارداد ۱۰۰ میلیون تومان تعیین شد.,mablagh-e gharardad 100 milyoon tomaan ta'yin shod.,مبلغ قرارداد 100 میلیون تومان تعیین شد.,fa,medium,million toman
+challenge_0228,currency_units,بازده سرمایه‌گذاری ۱۸٫۵٪ بود.,baazdah-e sarmayegozari 18.5 darsad bood.,بازده سرمایه گذاری 18.5% بود.,fa,hard,decimal + percent sign
+challenge_0229,currency_units,فاصله ۲ متر و ۳۰ سانتی‌متر است.,faseleh 2 metr o 30 santimetr ast.,فاصله 2 متر و 30 سانتی متر است.,fa,hard,compound measurement
+challenge_0230,names_places,محمدرضا شجریان از بزرگ‌ترین خوانندگان ایران بود.,Mohammadreza Shajarian az bozorgtarin khaanaandegaan-e Iran bood.,محمدرضا شجریان از بزرگ ترین خوانندگان ایران بود.,fa,hard,person name + ZWNJ
+challenge_0231,names_places,فروغ فرخزاد شاعر نامدار معاصر است.,Forough Farrokhzad sha'er-e naamdaar-e mo'aaser ast.,فروغ فرخزاد شاعر نامدار معاصر است.,fa,medium,female poet name
+challenge_0232,names_places,سعدی و حافظ در شیراز آرمیده‌اند.,Sa'di va Hafez dar Shiraz aaromideh-and.,سعدی و حافظ در شیراز آرمیده اند.,fa,medium,classical poets + city
+challenge_0233,names_places,دانشگاه صنعتی شریف در تهران واقع است.,daaneshgah-e san'ati-ye Sharif dar Tehraan vaq'e' ast.,دانشگاه صنعتی شریف در تهران واقع است.,fa,medium,institution + city
+challenge_0234,names_places,اصفهان به نصف جهان معروف است.,Esfahaan be nesf-e jahan ma'roof ast.,اصفهان به نصف جهان معروف است.,fa,medium,city + epithet
+challenge_0235,names_places,کوه دماوند بلندترین قله‌ی ایران است.,Kuh-e Damavand bolandtarin qolle-ye Iran ast.,کوه دماوند بلندترین قله ی ایران است.,fa,medium,mountain name
+challenge_0236,names_places,خلیج فارس در جنوب ایران قرار دارد.,Khalij-e Faaras dar jonub-e Iran gharar daarad.,خلیج فارس در جنوب ایران قرار دارد.,fa,easy,geographic
+challenge_0237,names_places,ابوعلی سینا پزشک و فیلسوف بزرگی بود.,Abu 'Ali Sina pezeshk va filosof-e bozorgi bood.,ابوعلی سینا پزشک و فیلسوف بزرگی بود.,fa,hard,classical name
+challenge_0238,names_places,میدان نقش جهان در اصفهان ثبت جهانی شده است.,Meydaan-e Naghshe Jahan dar Esfahaan sabt-e jahani shodeh ast.,میدان نقش جهان در اصفهان ثبت جهانی شده است.,fa,hard,monument name
+challenge_0239,names_places,رودخانه‌ی زاینده‌رود از اصفهان می‌گذرد.,Roodkhane-ye Zayandeh-Rood az Esfahaan migozarad.,رودخانه ی زاینده رود از اصفهان می گذرد.,fa,hard,river + double ZWNJ
+challenge_0240,names_places,تبریز مرکز استان آذربایجان شرقی است.,tabriz markaz-e ostaan-e aazarbayaan-e shorqi ast.,تبریز مرکز استان آذربایجان شرقی است.,fa,medium,city + province
+challenge_0241,names_places,بندرعباس در ساحل خلیج فارس قرار دارد.,bandar-e 'abbas dar sahel-e khaleej-e faars gharar daarad.,بندرعباس در ساحل خلیج فارس قرار دارد.,fa,medium,port city
+challenge_0242,names_places,نیما یوشیج پدر شعر نو فارسی است.,nimaa yooshij pedar-e she'r-e no-ye faarsi ast.,نیما یوشیج پدر شعر نو فارسی است.,fa,medium,poet name
+challenge_0243,names_places,جزیره‌ی کیش مقصد گردشگری محبوبی است.,jazire-ye kish maqsad-e gardeshgari-ye mahboobi ast.,جزیره ی کیش مقصد گردشگری محبوبی است.,fa,medium,island name
+challenge_0244,names_places,استان خوزستان تولیدکننده‌ی نفت است.,ostaan-e khoozestaan toleedkonande-ye naft ast.,استان خوزستان تولیدکننده ی نفت است.,fa,medium,province
+challenge_0245,names_places,پاسارگاد آرامگاه کوروش بزرگ است.,paasargaad aaraamgaah-e kooroosh-e bozorg ast.,پاسارگاد آرامگاه کوروش بزرگ است.,fa,hard,historic site + name
+challenge_0246,names_places,مشهد میزبان زائران بسیاری است.,mashhad mizbaan-e zaa'eraan-e besyaari ast.,مشهد میزبان زائران بسیاری است.,fa,medium,city
+challenge_0247,names_places,علی دایی رکورددار گلزنی بود.,ali daayi rekordDaar golzani bood.,علی دایی رکورددار گلزنی بود.,fa,medium,athlete name
+challenge_0248,names_places,کرمانشاه در غرب کشور واقع شده است.,kermanshaah dar gharb-e keshvar vaaqe' shodeh ast.,کرمانشاه در غرب کشور واقع شده است.,fa,medium,city
+challenge_0249,names_places,دریاچه‌ی ارومیه در حال احیا است.,daryaache-ye orumieh dar haal-e ehya ast.,دریاچه ی ارومیه در حال احیا است.,fa,hard,lake + ezafe
+challenge_0250,arabic_origin,مسئولیت این کار بر عهده‌ی من است.,maso'ooliyat-e een kaar bar 'ohde-ye man ast.,مسئولیت این کار بر عهده ی من است.,fa,hard,hamza on ye
+challenge_0251,arabic_origin,تأثیر این تصمیم بسیار زیاد بود.,ta'sir-e een tasmim besyaar ziyaad bood.,تاثیر این تصمیم بسیار زیاد بود.,fa,hard,hamza on alef
+challenge_0252,arabic_origin,او با تعجب به من نگاه کرد.,oo baa ta'ajjob be man negah kard.,او با تعجب به من نگاه کرد.,fa,medium,Arabic loan
+challenge_0253,arabic_origin,مؤسسه‌ی خیریه کمک‌های مردمی را جمع کرد.,mo'assese-ye kheiriye komak-haa-ye mardomi raa jam' kard.,مؤسسه ی خیریه کمک های مردمی را جمع کرد.,fa,hard,hamza on waw
+challenge_0254,arabic_origin,اطلاعات لازم را جمع‌آوری کردیم.,ettela'aat-e laazem raa jam'aavari kardim.,اطلاعات لازم را جمع آوری کردیم.,fa,medium,Arabic plural pattern
+challenge_0255,arabic_origin,قرآن کتاب مقدس مسلمانان است.,qoraan ketaab-e moghaddas-e mosalmaan an ast.,قرآن کتاب مقدس مسلمانان است.,fa,medium,religious term
+challenge_0256,arabic_origin,موضوع جلسه بسیار مهم بود.,mozoo'-e jalese besyaar mohem bood.,موضوع جلسه بسیار مهم بود.,fa,easy,common loan
+challenge_0257,arabic_origin,انتظار می‌رود وضعیت بهبود یابد.,entezar miravad vaz'iyat bebood yaabad.,انتظار می رود وضعیت بهبود یابد.,fa,medium,Arabic verbal noun
+challenge_0258,arabic_origin,مصلحت در سکوت بود.,maslahat dar sokoot bood.,مصلحت در سکوت بود.,fa,hard,less common loan
+challenge_0259,arabic_origin,حقیقت را به او گفتم.,haqiq'at raa be oo goftam.,حقیقت را به او گفتم.,fa,easy,common abstract
+challenge_0260,arabic_origin,تحقیقات علمي در اين زمينه ادامه دارد.,tahqiqaat-e elmi dar een zamineh edaame daarad.,تحقیقات علمی در این زمینه ادامه دارد.,fa,hard,ARABIC ye/kaf forms -- confusable test
+challenge_0261,arabic_origin,مطالعه‌ی دقيق مدارك ضروری است.,motaale'-ye daghigh-e madaarek-e zaroori ast.,مطالعه ی دقیق مدارک ضروری است.,fa,hard,mixed Arabic ي and ك
+challenge_0262,arabic_origin,عدالت اساس جامعه است.,edaalat asas-e jaame'e ast.,عدالت اساس جامعه است.,fa,medium,ع initial
+challenge_0263,arabic_origin,اکثریت اعضا موافقت کردند.,eksariyat-e a'zaa movaafeqat kardand.,اکثریت اعضا موافقت کردند.,fa,hard,Arabic plural اعضا
+challenge_0264,arabic_origin,شرایط فعلی مناسب نیست.,sharayet-e fa'li monaaseb nist.,شرایط فعلی مناسب نیست.,fa,medium,Arabic plural شرایط
+challenge_0265,loanwords_codeswitch,لطفاً فایل را دانلود کنید.,lotfan faayl raa daanlood konid.,لطفا فایل را دانلود کنید.,fa+en,medium,download loan
+challenge_0266,loanwords_codeswitch,این اپلیکیشن روی موبایل نصب می‌شود.,een aplikeshan rooye movaabil nasb mishavad.,این اپلیکیشن روی موبایل نصب می شود.,fa+en,medium,app + mobile
+challenge_0267,loanwords_codeswitch,او یک ایمیل برای من فرستاد.,oo yek e-mail baraa-ye man ferestaad.,او یک ایمیل برای من فرستاد.,fa+en,easy,email
+challenge_0268,loanwords_codeswitch,سرور شرکت دیشب داون شد.,server-e sherkat dishab daawn shod.,سرور شرکت دیشب داون شد.,fa+en,hard,"server + down, tech slang"
+challenge_0269,loanwords_codeswitch,لینک را در چت ارسال کن.,link raa dar chat ersaal kon.,لینک را در چت ارسال کن.,fa+en,medium,link + chat
+challenge_0270,loanwords_codeswitch,تیم مارکتینگ کمپین جدیدی راه‌اندازی کرد.,team marketing-e kampin-e jadidi raah andazi kard.,تیم مارکتینگ کمپین جدیدی راه اندازی کرد.,fa+en,hard,marketing + campaign
+challenge_0271,loanwords_codeswitch,please send me the report فردا.,please send me the report fardaa.,please send me the report فردا.,fa+en,hard,true code-switch EN->FA
+challenge_0272,loanwords_codeswitch,این مدل از Machine Learning استفاده می‌کند.,een model az Machine Learning estefaade mikonad.,این مدل از Machine Learning استفاده می کند.,fa+en,hard,Latin-script technical term
+challenge_0273,loanwords_codeswitch,اینترنت خانه‌ی ما پرسرعت است.,internet-e khaane-ye maa porsor'at ast.,اینترنت خانه ی ما پرسرعت است.,fa+en,medium,internet
+challenge_0274,loanwords_codeswitch,او در شرکت Google کار می‌کند.,oo dar sherkat-e Google kaar mikonad.,او در شرکت Google کار می کند.,fa+en,hard,Latin brand name
+challenge_0275,loanwords_codeswitch,فایل PDF را پرینت بگیر.,faayl-e PDF raa print begir.,فایل PDF را پرینت بگیر.,fa+en,hard,acronym + verb
+challenge_0276,loanwords_codeswitch,پسورد خود را ریست کنید.,password-e khod raa rist konid.,پسورد خود را ریست کنید.,fa+en,medium,password + reset
+challenge_0277,loanwords_codeswitch,کیفیت ویدیو خیلی خوب بود.,keyfiyat-e video kheyli khub bud.,کیفیت ویدیو خیلی خوب بود.,fa+en,easy,video
+challenge_0278,loanwords_codeswitch,لپ‌تاپ من باتری‌اش ضعیف است.,laptop-e man baatari-ash za'if ast.,لپ تاپ من باتری اش ضعیف است.,fa+en,hard,laptop + battery + ZWNJ
+challenge_0279,loanwords_codeswitch,این وب‌سایت ریسپانسیو طراحی شده است.,een web-sayt responsive tarrahi shodeh ast.,این وب سایت ریسپانسیو طراحی شده است.,fa+en,hard,website + responsive
+challenge_0280,difficult_phonemes,غلغلک دادن کودک را خنداند.,gholgholak daadan-e koodak raa khandand.,غلغلک دادن کودک را خنداند.,fa,hard,غ + ل cluster
+challenge_0281,difficult_phonemes,قوطی کنسرو را باز کرد.,qooti konservo raa baaz kard.,قوطی کنسرو را باز کرد.,fa,hard,ق + و
+challenge_0282,difficult_phonemes,خرخر کردن او خواب مرا آشفت.,kharkhar kardan-esh khaab-e maa aashoft.,خرخر کردن او خواب مرا آشفت.,fa,hard,خ repetition
+challenge_0283,difficult_phonemes,ژاله بر برگ‌های ژرف نشسته بود.,zhaaleh bar-e barghaa-ye zharf neshasteh bood.,ژاله بر برگ های ژرف نشسته بود.,fa,hard,ژ initial x2
+challenge_0284,difficult_phonemes,حجت‌الاسلام سخنرانی کرد.,hojjat-ol-eslaam sokhanraani kard.,حجت الاسلام سخنرانی کرد.,fa,hard,ح + ج + ZWNJ
+challenge_0285,difficult_phonemes,عقرب در شکاف سنگ پنهان شد.,aghrab dar shakaaf-e sang penhaan shod.,عقرب در شکاف سنگ پنهان شد.,fa,hard,ع + ق
+challenge_0286,difficult_phonemes,طوطی سبز روی شاخه نشست.,tooti-ye sabz rooye shaakhe neshast.,طوطی سبز روی شاخه نشست.,fa,medium,ط initial
+challenge_0287,difficult_phonemes,ثروتمندان مالیات می‌پردازند.,servatmandaan maaliyaat mipardazand.,ثروتمندان مالیات می پردازند.,fa,hard,ث initial
+challenge_0288,difficult_phonemes,ضحاک در اساطیر ایران آمده است.,zahhaak dar asaatir-e iran aamadeh ast.,ضحاک در اساطیر ایران آمده است.,fa,hard,ض initial
+challenge_0289,difficult_phonemes,ظرف‌های کثیف را شستم.,zarf-haa-ye kasif raa shostam.,ظرف های کثیف را شستم.,fa,hard,ظ initial
+challenge_0290,difficult_phonemes,صبح زود از خواب برخاستم.,sobhe zood az khaab barkhaastam.,صبح زود از خواب برخاستم.,fa,medium,ص initial
+challenge_0291,difficult_phonemes,مستحضرید که وقت کم است.,mostahzarid ke vaght kam ast.,مستحضرید که وقت کم است.,fa,hard,consonant cluster
+challenge_0292,difficult_phonemes,اشتیاق او مشهود بود.,eshtiyaaq-e oo mashhood bood.,اشتیاق او مشهود بود.,fa,hard,ش + ت cluster
+challenge_0293,difficult_phonemes,تخصص او در رشته‌ی فیزیک است.,takhasos-esh dar reshte-ye fizyk ast.,تخصص او در رشته ی فیزیک است.,fa,hard,خ + ص
+challenge_0294,difficult_phonemes,قرقره‌ی نخ روی زمین افتاد.,gharghare-ye nakh rooye zamin oftaad.,قرقره ی نخ روی زمین افتاد.,fa,hard,ق + ر repetition
+challenge_0295,difficult_phonemes,سرسختانه از حق خود دفاع کرد.,sarsakhtaneh az haq-e khod defaa' kard.,سرسختانه از حق خود دفاع کرد.,fa,hard,س + ر + س cluster
+challenge_0296,difficult_phonemes,مشکلات اقتصادی گسترش یافت.,moshkelat-e eqtesaadi gostarsh yaaft.,مشکلات اقتصادی گسترش یافت.,fa,medium,multi-syllable
+challenge_0297,difficult_phonemes,خواهرم خواب بود.,khaharam khaab bood.,خواهرم خواب بود.,fa,hard,خوا silent waw x2
+challenge_0298,difficult_phonemes,خویشاوندان ما در خوزستان زندگی می‌کنند.,khishavaandan-e maa dar khoozestaan zendegi mikonand.,خویشاوندان ما در خوزستان زندگی می کنند.,fa,hard,خوی + خوز
+challenge_0299,difficult_phonemes,استخر شنا تعطیل است.,estakhr-e shenaa ta'til ast.,استخر شنا تعطیل است.,fa,hard,س+ت+خ cluster
+challenge_0300,emotion_style,خیلی خوشحالم که تو را می‌بینم!,kheyli khoshhaalam ke to-raa mibinam!,خیلی خوشحالم که تو را می بینم!,fa,medium,joy
+challenge_0301,emotion_style,متأسفم که این خبر را می‌شنوی.,mote'assefam ke een khabar ra mishenavi.,متاسفم که این خبر را می شنوی.,fa,medium,sadness + hamza
+challenge_0302,emotion_style,از دست تو خیلی عصبانی هستم.,az dast-e to kheyli asabaani hastam.,از دست تو خیلی عصبانی هستم.,fa,medium,anger
+challenge_0303,emotion_style,نمی‌دانم چه بگویم، واقعاً شگفت‌زده شدم.,"nemidaanam che beguyam, vaghe'an shegeft-zade shodam.","نمی دانم چه بگویم, واقعا شگفت زده شدم.",fa,hard,surprise + ZWNJ
+challenge_0304,emotion_style,آرام باش، همه چیز درست می‌شود.,"aaraam baash, hame chiz dorost mishavad.","آرام باش, همه چیز درست می شود.",fa,medium,calming
+challenge_0305,emotion_style,چقدر دلم برایت تنگ شده بود.,cheqadr delam baraayat tang shode bood.,چقدر دلم برایت تنگ شده بود.,fa,medium,longing
+challenge_0306,emotion_style,با کمال احترام، با شما موافق نیستم.,"baa kamal-e ehteraam, baa shomaa movafegh nistam.","با کمال احترام, با شما موافق نیستم.",fa,hard,formal disagreement
+challenge_0307,emotion_style,وای خدای من، باورنکردنی است!,"vaa-ye khodaa-ye man, bavaar-nakardani ast!","وای خدای من, باورنکردنی است!",fa,medium,shock
+challenge_0308,emotion_style,لطفاً کمی صبر کنید، الان می‌آیم.,"lotfan kami sabr konid, al-aan mi-aaayam.","لطفا کمی صبر کنید, الان می آیم.",fa,medium,polite waiting
+challenge_0309,emotion_style,خسته‌ام، دیگر نمی‌توانم ادامه دهم.,"khaste'am, digar nemitavaanam edaame daham.","خسته ام, دیگر نمی توانم ادامه دهم.",fa,hard,fatigue + ZWNJ
+challenge_0310,emotion_style,تبریک می‌گویم! موفقیت را سزاوار بودی.,tabrik miguyam! movafaghiat ra sazaavar budi.,تبریک می گویم! موفقیت را سزاوار بودی.,fa,medium,congratulation
+challenge_0311,emotion_style,می‌ترسم اتفاق بدی بیفتد.,mitarsam ettefaq-e badi bioftad.,می ترسم اتفاق بدی بیفتد.,fa,medium,fear
+challenge_0312,emotion_style,به تو افتخار می‌کنم.,be to eftekhaar mikonam.,به تو افتخار می کنم.,fa,easy,pride
+challenge_0313,emotion_style,این تصمیم کاملاً اشتباه بود.,een tasmim kaamelan eshtebaah bood.,این تصمیم کاملا اشتباه بود.,fa,medium,firm criticism
+challenge_0314,emotion_style,هیس! صدایی نیاور.,hiss! sedaayi nayaavar.,هیس! صدایی نیاور.,fa,medium,whisper instruction
+challenge_0315,emotion_style,راستش را بخواهی، مطمئن نیستم.,"raastesho ra bekhaahi, motma'en nistam.","راستش را بخواهی, مطمئن نیستم.",fa,medium,hesitation
+challenge_0316,emotion_style,عالی بود! دوباره تکرار کن.,aali bood! dobaare tekrar kon.,عالی بود! دوباره تکرار کن.,fa,easy,enthusiasm
+challenge_0317,emotion_style,دلم گرفته است، حوصله‌ی هیچ کاری ندارم.,"delam gerefte ast, hosseley-e hich kaari nadaaram.","دلم گرفته است, حوصله ی هیچ کاری ندارم.",fa,hard,melancholy idiom
+challenge_0318,emotion_style,با صدای بلند و شمرده صحبت کنید.,baa sedaay-e boland va shomordeh sohbat konid.,با صدای بلند و شمرده صحبت کنید.,fa,medium,instructional style
+challenge_0319,emotion_style,زمزمه‌کنان از کنار ما گذشت.,zamzameh-konaan az kenaar-e maa gozasht.,زمزمه کنان از کنار ما گذشت.,fa,hard,soft narrative + ZWNJ

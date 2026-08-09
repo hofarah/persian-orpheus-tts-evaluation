@@ -1,0 +1,53 @@
+[
+  {
+    "sample_id": "demo_00",
+    "input_text": "man faatemeh hastam",
+    "model": "ours_orpheus_finglish",
+    "checkpoint": "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-4865",
+    "generation_seconds": 2.67,
+    "success": true,
+    "audio_path": "demo_output/ours_orpheus_finglish/demo_00.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 1.621,
+    "real_time_factor": 1.574,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "من فوتم هستم",
+    "asr_language": "fa",
+    "asr_language_confidence": 0.4214
+  },
+  {
+    "sample_id": "demo_01",
+    "input_text": "man fatemeh hastam",
+    "model": "ours_orpheus_finglish",
+    "checkpoint": "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-4865",
+    "generation_seconds": 2.58,
+    "success": true,
+    "audio_path": "demo_output/ours_orpheus_finglish/demo_01.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 1.707,
+    "real_time_factor": 1.439,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "من فاطمه هستم.",
+    "asr_language": "fa",
+    "asr_language_confidence": 0.8914
+  },
+  {
+    "sample_id": "demo_02",
+    "input_text": "esmet chie azizam?",
+    "model": "ours_orpheus_finglish",
+    "checkpoint": "David-ger/Orpheus-llama3b-fa-finetuned-gpt5-mini-4865",
+    "generation_seconds": 3.42,
+    "success": true,
+    "audio_path": "demo_output/ours_orpheus_finglish/demo_02.wav",
+    "sample_rate": 24000,
+    "duration_seconds": 2.304,
+    "real_time_factor": 1.433,
+    "validation_ok": true,
+    "validation_reason": null,
+    "asr_transcript": "این سمت چیه عزیزم؟",
+    "asr_language": "fa",
+    "asr_language_confidence": 0.9591
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "training_set": {
+    "repo": "David-ger/Persian-tts-finglish-orpheus",
+    "n_utterances": 19458,
+    "total_hours": 50.795,
+    "clean_only_hours": 43.443,
+    "mean_seconds": 9.4,
+    "median_seconds": 8.36,
+    "max_seconds": 29.78,
+    "README_claim": "over 20 hours",
+    "brief_claim": "approximately 29 hours",
+    "VERDICT": "both understate the corpus; measured value governs"
+  },
+  "text_quality": {
+    "clean_finglish": {
+      "rows": 16875,
+      "percent": 86.73
+    },
+    "fully_persian_script": {
+      "rows": 2036,
+      "percent": 10.46
+    },
+    "mixed_contamination": {
+      "rows": 396,
+      "percent": 2.04
+    },
+    "empty_or_1char": {
+      "rows": 150,
+      "percent": 0.77
+    },
+    "mostly_persian": {
+      "rows": 1,
+      "percent": 0.01
+    },
+    "cause": "bare `except:` in dataset_finglish_generator.ipynb wrote raw Persian text into the Finglish column on API failure",
+    "consequence": "the Persian-script ablation (S3) is NOT zero-shot"
+  },
+  "generation_cap": {
+    "max_new_tokens": 1200,
+    "max_groups": 171,
+    "max_seconds": 14.592,
+    "training_utterances_exceeding": 3092,
+    "percent_exceeding": 15.89
+  },
+  "label_masking": {
+    "rows_checked": 200,
+    "labels_identical_to_input_ids": 200,
+    "total_minus100_tokens": 0,
+    "conclusion": "no prompt masking; loss covered text tokens as well as audio"
+  },
+  "speakers": {
+    "female1": 2000
+  },
+  "held_out": {
+    "full_corpus_repo": "David-ger/tts-orpheus-persian",
+    "full_rows": 35378,
+    "train_rows": 19458,
+    "ratio": 0.55,
+    "interpretation": "training took a contiguous train[:55%] prefix; rows >= 19458 are held out by construction"
+  },
+  "codec": {
+    "model": "hubertsiuzdak/snac_24khz",
+    "sample_rate": 24000,
+    "samples_per_7token_group": 2048,
+    "frame_rate_hz": 11.7188,
+    "token_rate_per_second": 82.03
+  }
+}
